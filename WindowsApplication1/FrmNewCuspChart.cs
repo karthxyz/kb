@@ -1,0 +1,2630 @@
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Diagnostics;
+using System.Drawing;
+using System.Drawing.Printing;
+using System.Runtime.CompilerServices;
+using System.Windows.Forms;
+using Microsoft.VisualBasic;
+using Microsoft.VisualBasic.CompilerServices;
+using WindowsApplication1.My;
+
+namespace WindowsApplication1;
+
+[DesignerGenerated]
+public class FrmNewCuspChart : Form
+{
+	public class dasadata
+	{
+		public int[] mDasL;
+
+		public int[,] bDasL;
+
+		public int[,,] aDasL;
+
+		public int[,,,] sDasL;
+
+		public double[] mDas;
+
+		public double[,] bDas;
+
+		public double[,,] aDas;
+
+		public double[,,,] sDas;
+
+		public dasadata()
+		{
+			mDasL = new int[9];
+			bDasL = new int[9, 9];
+			aDasL = new int[9, 9, 9];
+			sDasL = new int[9, 9, 9, 9];
+			mDas = new double[9];
+			bDas = new double[9, 9];
+			aDas = new double[9, 9, 9];
+			sDas = new double[9, 9, 9, 9];
+		}
+	}
+
+	private static List<WeakReference> __ENCList = new List<WeakReference>();
+
+	private IContainer components;
+
+	[AccessedThroughProperty("DgvPrograssionTableFull")]
+	private DataGridView _DgvPrograssionTableFull;
+
+	[AccessedThroughProperty("GroupBox2")]
+	private GroupBox _GroupBox2;
+
+	[AccessedThroughProperty("TxtBirthSecond")]
+	private TextBox _TxtBirthSecond;
+
+	[AccessedThroughProperty("TxtBirthMinute")]
+	private TextBox _TxtBirthMinute;
+
+	[AccessedThroughProperty("TxtBirthHour")]
+	private TextBox _TxtBirthHour;
+
+	[AccessedThroughProperty("TxtWeekDay")]
+	private TextBox _TxtWeekDay;
+
+	[AccessedThroughProperty("TxtBirthYear")]
+	private TextBox _TxtBirthYear;
+
+	[AccessedThroughProperty("TxtBirthMonth")]
+	private TextBox _TxtBirthMonth;
+
+	[AccessedThroughProperty("TxtBirthDay")]
+	private TextBox _TxtBirthDay;
+
+	[AccessedThroughProperty("TxtBirthPlace")]
+	private TextBox _TxtBirthPlace;
+
+	[AccessedThroughProperty("TxtTcMM")]
+	private TextBox _TxtTcMM;
+
+	[AccessedThroughProperty("TxtTcHH")]
+	private TextBox _TxtTcHH;
+
+	[AccessedThroughProperty("TxtTcPM")]
+	private TextBox _TxtTcPM;
+
+	[AccessedThroughProperty("TxtTzMM")]
+	private TextBox _TxtTzMM;
+
+	[AccessedThroughProperty("TxtTzHH")]
+	private TextBox _TxtTzHH;
+
+	[AccessedThroughProperty("TxtTzPM")]
+	private TextBox _TxtTzPM;
+
+	[AccessedThroughProperty("TxtLonEW")]
+	private TextBox _TxtLonEW;
+
+	[AccessedThroughProperty("TxtLonSec")]
+	private TextBox _TxtLonSec;
+
+	[AccessedThroughProperty("TxtLonMin")]
+	private TextBox _TxtLonMin;
+
+	[AccessedThroughProperty("TxtLonDeg")]
+	private TextBox _TxtLonDeg;
+
+	[AccessedThroughProperty("TxtLatNS")]
+	private TextBox _TxtLatNS;
+
+	[AccessedThroughProperty("TxtLatSec")]
+	private TextBox _TxtLatSec;
+
+	[AccessedThroughProperty("TxtLatMin")]
+	private TextBox _TxtLatMin;
+
+	[AccessedThroughProperty("TxtLatDeg")]
+	private TextBox _TxtLatDeg;
+
+	[AccessedThroughProperty("CmbRot")]
+	private ComboBox _CmbRot;
+
+	[AccessedThroughProperty("cmbMF")]
+	private ComboBox _cmbMF;
+
+	[AccessedThroughProperty("txtName")]
+	private TextBox _txtName;
+
+	[AccessedThroughProperty("BtnRun")]
+	private Button _BtnRun;
+
+	[AccessedThroughProperty("PrnDocA4")]
+	private PrintDocument _PrnDocA4;
+
+	[AccessedThroughProperty("BtnPrint")]
+	private Button _BtnPrint;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn32")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn32;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn33")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn33;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn34")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn34;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn35")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn35;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn36")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn36;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn38")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn38;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn40")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn40;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn42")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn42;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn43")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn43;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn44")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn44;
+
+	[AccessedThroughProperty("DataGridViewTextBoxColumn45")]
+	private DataGridViewTextBoxColumn _DataGridViewTextBoxColumn45;
+
+	[AccessedThroughProperty("Column4")]
+	private DataGridViewTextBoxColumn _Column4;
+
+	[AccessedThroughProperty("Column1")]
+	private DataGridViewTextBoxColumn _Column1;
+
+	private double[] _2193kp;
+
+	private DataTable dt;
+
+	private double[] TransitPos;
+
+	private int[] TransitPosID;
+
+	private int TransitTotal;
+
+	private DataTable DatatableSort;
+
+	internal virtual DataGridView DgvPrograssionTableFull
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DgvPrograssionTableFull;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DgvPrograssionTableFull = value;
+		}
+	}
+
+	internal virtual GroupBox GroupBox2
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _GroupBox2;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_GroupBox2 = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthSecond
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthSecond;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthSecond = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthMinute
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthMinute;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthMinute = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthHour
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthHour;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthHour = value;
+		}
+	}
+
+	internal virtual TextBox TxtWeekDay
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtWeekDay;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtWeekDay = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthYear
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthYear;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthYear = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthMonth
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthMonth;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthMonth = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthDay
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthDay;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthDay = value;
+		}
+	}
+
+	internal virtual TextBox TxtBirthPlace
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtBirthPlace;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtBirthPlace = value;
+		}
+	}
+
+	internal virtual TextBox TxtTcMM
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTcMM;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTcMM = value;
+		}
+	}
+
+	internal virtual TextBox TxtTcHH
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTcHH;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTcHH = value;
+		}
+	}
+
+	internal virtual TextBox TxtTcPM
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTcPM;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTcPM = value;
+		}
+	}
+
+	internal virtual TextBox TxtTzMM
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTzMM;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTzMM = value;
+		}
+	}
+
+	internal virtual TextBox TxtTzHH
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTzHH;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTzHH = value;
+		}
+	}
+
+	internal virtual TextBox TxtTzPM
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtTzPM;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtTzPM = value;
+		}
+	}
+
+	internal virtual TextBox TxtLonEW
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLonEW;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLonEW = value;
+		}
+	}
+
+	internal virtual TextBox TxtLonSec
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLonSec;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLonSec = value;
+		}
+	}
+
+	internal virtual TextBox TxtLonMin
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLonMin;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLonMin = value;
+		}
+	}
+
+	internal virtual TextBox TxtLonDeg
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLonDeg;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLonDeg = value;
+		}
+	}
+
+	internal virtual TextBox TxtLatNS
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLatNS;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLatNS = value;
+		}
+	}
+
+	internal virtual TextBox TxtLatSec
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLatSec;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLatSec = value;
+		}
+	}
+
+	internal virtual TextBox TxtLatMin
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLatMin;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLatMin = value;
+		}
+	}
+
+	internal virtual TextBox TxtLatDeg
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _TxtLatDeg;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_TxtLatDeg = value;
+		}
+	}
+
+	internal virtual ComboBox CmbRot
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _CmbRot;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_CmbRot = value;
+		}
+	}
+
+	internal virtual ComboBox cmbMF
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _cmbMF;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_cmbMF = value;
+		}
+	}
+
+	internal virtual TextBox txtName
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _txtName;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_txtName = value;
+		}
+	}
+
+	internal virtual Button BtnRun
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _BtnRun;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			EventHandler eventHandler = Button1_Click;
+			if (_BtnRun != null)
+			{
+				((Control)_BtnRun).Click -= eventHandler;
+			}
+			_BtnRun = value;
+			if (_BtnRun != null)
+			{
+				((Control)_BtnRun).Click += eventHandler;
+			}
+		}
+	}
+
+	internal virtual PrintDocument PrnDocA4
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _PrnDocA4;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+			//IL_000e: Expected O, but got Unknown
+			PrintPageEventHandler val = new PrintPageEventHandler(PrnDocA4_PrintPage);
+			if (_PrnDocA4 != null)
+			{
+				_PrnDocA4.PrintPage -= val;
+			}
+			_PrnDocA4 = value;
+			if (_PrnDocA4 != null)
+			{
+				_PrnDocA4.PrintPage += val;
+			}
+		}
+	}
+
+	internal virtual Button BtnPrint
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _BtnPrint;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			EventHandler eventHandler = BtnPrint_Click;
+			if (_BtnPrint != null)
+			{
+				((Control)_BtnPrint).Click -= eventHandler;
+			}
+			_BtnPrint = value;
+			if (_BtnPrint != null)
+			{
+				((Control)_BtnPrint).Click += eventHandler;
+			}
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn32
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn32;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn32 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn33
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn33;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn33 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn34
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn34;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn34 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn35
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn35;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn35 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn36
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn36;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn36 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn38
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn38;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn38 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn40
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn40;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn40 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn42
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn42;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn42 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn43
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn43;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn43 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn44
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn44;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn44 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn DataGridViewTextBoxColumn45
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _DataGridViewTextBoxColumn45;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_DataGridViewTextBoxColumn45 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn Column4
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _Column4;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_Column4 = value;
+		}
+	}
+
+	internal virtual DataGridViewTextBoxColumn Column1
+	{
+		[DebuggerNonUserCode]
+		get
+		{
+			return _Column1;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[DebuggerNonUserCode]
+		set
+		{
+			_Column1 = value;
+		}
+	}
+
+	public FrmNewCuspChart()
+	{
+		((Form)this).Load += FrmNewCuspChart_Load;
+		lock (__ENCList)
+		{
+			__ENCList.Add(new WeakReference(this));
+		}
+		_2193kp = new double[2194]
+		{
+			0.0, 0.045277778, 0.175, 0.213888889, 0.278611111, 0.324166667, 0.440833333, 0.544444444, 0.6675, 0.777777778,
+			1.148055556, 1.259166667, 1.444444444, 1.574166667, 1.9075, 2.203611111, 2.555555556, 2.870277778, 3.0, 3.033333333,
+			3.088888889, 3.127777778, 3.227777778, 3.316666667, 3.422222222, 3.533333333, 3.555555556, 3.683333333, 3.759166667, 3.824166667,
+			3.990833333, 4.138888889, 4.314722222, 4.472222222, 4.536944444, 4.722222222, 4.777777778, 4.823055556, 4.939722222, 5.043611111,
+			5.166666667, 5.276944444, 5.322222222, 5.451944444, 5.490833333, 5.555555556, 5.855555556, 6.122222222, 6.438888889, 6.722222222,
+			6.838888889, 7.172222222, 7.272222222, 7.438888889, 7.555555556, 7.7925, 8.074166667, 8.325833333, 8.429722222, 8.725833333,
+			8.814722222, 8.963055556, 9.066666667, 9.333333333, 9.6675, 9.966666667, 10.08972222, 10.44166667, 10.54722222, 10.72305556,
+			10.84638889, 11.16305556, 11.44444444, 11.71194444, 11.82222222, 12.13694444, 12.23138889, 12.38888889, 12.49916667, 12.7825,
+			13.03416667, 13.33333333, 13.70361111, 13.81472222, 14.0, 14.12972222, 14.46305556, 14.75916667, 15.11111111, 15.42583333,
+			15.55555556, 15.58888889, 15.64444444, 15.68333333, 15.8, 15.87222222, 15.97777778, 16.07222222, 16.11111111, 16.22222222,
+			16.31472222, 16.37972222, 16.54638889, 16.69444444, 16.87027778, 17.02777778, 17.0925, 17.27777778, 17.33333333, 17.37861111,
+			17.49527778, 17.59916667, 17.72222222, 17.8325, 17.87777778, 18.0075, 18.04638889, 18.11111111, 18.41111111, 18.67777778,
+			18.99444444, 19.27777778, 19.39444444, 19.72777778, 19.82777778, 19.99444444, 20.11111111, 20.34805556, 20.62972222, 20.88138889,
+			20.98527778, 21.28138889, 21.37027778, 21.51861111, 21.62222222, 21.88888889, 22.22305556, 22.52222222, 22.64527778, 22.99722222,
+			23.10277778, 23.27861111, 23.40194444, 23.71861111, 24.0, 24.2675, 24.37777778, 24.6925, 24.78694444, 24.94444444,
+			25.05472222, 25.33805556, 25.58972222, 25.88888889, 25.93416667, 26.06388889, 26.10277778, 26.1675, 26.21305556, 26.32972222,
+			26.43333333, 26.55638889, 26.66666667, 26.71666667, 26.75555556, 26.79444444, 26.89444444, 26.98333333, 27.08888889, 27.18333333,
+			27.22222222, 27.33333333, 27.42583333, 27.49083333, 27.6575, 27.80555556, 27.98138889, 28.13888889, 28.20361111, 28.38888889,
+			28.44444444, 28.48972222, 28.60638889, 28.71027778, 28.83333333, 28.94361111, 28.98888889, 29.11861111, 29.1575, 29.22222222,
+			29.52222222, 29.78888889, 30.0, 30.10555556, 30.38888889, 30.50555556, 30.83888889, 30.93888889, 31.10555556, 31.22222222,
+			31.45916667, 31.74083333, 31.9925, 32.09638889, 32.3925, 32.48138889, 32.62972222, 32.73333333, 33.0, 33.33416667,
+			33.65, 33.75638889, 34.10833333, 34.21388889, 34.38972222, 34.51305556, 34.82972222, 35.11111111, 35.37861111, 35.48888889,
+			35.80361111, 35.89805556, 36.05555556, 36.16583333, 36.44916667, 36.70083333, 37.0, 37.04527778, 37.175, 37.21388889,
+			37.27861111, 37.32416667, 37.44083333, 37.54444444, 37.6675, 37.77777778, 38.14805556, 38.25916667, 38.44444444, 38.57416667,
+			38.9075, 39.20361111, 39.55555556, 39.87027778, 40.0, 40.0925, 40.1575, 40.32416667, 40.47222222, 40.64805556,
+			40.80555556, 40.87027778, 41.05555556, 41.11111111, 41.15638889, 41.27305556, 41.37694444, 41.5, 41.61027778, 41.65555556,
+			41.78527778, 41.82416667, 41.88888889, 42.18888889, 42.45555556, 42.77222222, 43.05555556, 43.17222222, 43.50555556, 43.60555556,
+			43.77222222, 43.88888889, 44.12583333, 44.4075, 44.65916667, 44.76305556, 45.05916667, 45.14805556, 45.29638889, 45.4,
+			45.66666667, 46.00083333, 46.3, 46.42305556, 46.775, 46.88055556, 47.05638889, 47.17972222, 47.49638889, 47.77777778,
+			48.04527778, 48.15555556, 48.47027778, 48.56472222, 48.72222222, 48.8325, 49.11583333, 49.3675, 49.66666667, 49.71194444,
+			49.84166667, 49.88055556, 49.94527778, 49.99083333, 50.1075, 50.21111111, 50.33416667, 50.44444444, 50.81472222, 50.92583333,
+			51.11111111, 51.24083333, 51.57416667, 51.87027778, 52.22222222, 52.53694444, 52.66666667, 52.7, 52.75555556, 52.79444444,
+			52.89444444, 52.98333333, 53.08888889, 53.18333333, 53.22222222, 53.33333333, 53.37861111, 53.49527778, 53.59916667, 53.72222222,
+			53.8325, 53.87777778, 54.0075, 54.04638889, 54.11111111, 54.41111111, 54.67777778, 54.99444444, 55.27777778, 55.39444444,
+			55.72777778, 55.82777778, 55.99444444, 56.11111111, 56.34805556, 56.62972222, 56.88138889, 56.98527778, 57.28138889, 57.37027778,
+			57.51861111, 57.62222222, 57.88888889, 58.22305556, 58.52222222, 58.64527778, 58.99722222, 59.10277778, 59.27861111, 59.40194444,
+			59.71861111, 60.0, 60.2675, 60.37777778, 60.6925, 60.78694444, 60.94444444, 61.05472222, 61.33805556, 61.58972222,
+			61.88888889, 61.93416667, 62.06388889, 62.10277778, 62.1675, 62.21305556, 62.32972222, 62.43333333, 62.55638889, 62.66666667,
+			63.03694444, 63.14805556, 63.33333333, 63.46305556, 63.79638889, 64.0925, 64.44444444, 64.75916667, 64.88888889, 64.92222222,
+			64.97777778, 65.01666667, 65.11666667, 65.20555556, 65.31111111, 65.40555556, 65.44444444, 65.55555556, 65.64805556, 65.71305556,
+			65.87972222, 66.02777778, 66.20361111, 66.36111111, 66.42583333, 66.61111111, 66.66666667, 66.96666667, 67.23333333, 67.55,
+			67.83333333, 67.95, 68.28333333, 68.38333333, 68.55, 68.66666667, 68.90361111, 69.18527778, 69.43694444, 69.54083333,
+			69.83694444, 69.92583333, 70.07416667, 70.17777778, 70.44444444, 70.77861111, 71.07777778, 71.20083333, 71.55277778, 71.65833333,
+			71.83416667, 71.9575, 72.27416667, 72.55555556, 72.82305556, 72.93333333, 73.24805556, 73.3425, 73.5, 73.61027778,
+			73.89361111, 74.14527778, 74.44444444, 74.48972222, 74.61944444, 74.65833333, 74.72305556, 74.76861111, 74.88527778, 74.98888889,
+			75.11194444, 75.22222222, 75.5925, 75.70361111, 75.88888889, 76.01861111, 76.35194444, 76.64805556, 77.0, 77.31472222,
+			77.44444444, 77.47777778, 77.53333333, 77.57222222, 77.67222222, 77.76111111, 77.86666667, 77.96111111, 78.0, 78.11111111,
+			78.20361111, 78.26861111, 78.43527778, 78.58333333, 78.75916667, 78.91666667, 78.98138889, 79.16666667, 79.22222222, 79.2675,
+			79.38416667, 79.48805556, 79.61111111, 79.72138889, 79.76666667, 79.89638889, 79.93527778, 80.0, 80.23694444, 80.51861111,
+			80.77027778, 80.87416667, 81.17027778, 81.25916667, 81.4075, 81.51111111, 81.77777778, 82.11194444, 82.41111111, 82.53416667,
+			82.88611111, 82.99166667, 83.1675, 83.29083333, 83.6075, 83.88888889, 84.15638889, 84.26666667, 84.58138889, 84.67583333,
+			84.83333333, 84.94361111, 85.22694444, 85.47861111, 85.77777778, 85.82305556, 85.95277778, 85.99166667, 86.05638889, 86.10194444,
+			86.21861111, 86.32222222, 86.44527778, 86.55555556, 86.92583333, 87.03694444, 87.22222222, 87.35194444, 87.68527778, 87.98138889,
+			88.33333333, 88.64805556, 88.77777778, 88.81111111, 88.86666667, 88.90555556, 89.00555556, 89.09444444, 89.2, 89.29444444,
+			89.33333333, 89.44444444, 89.53694444, 89.60194444, 89.76861111, 89.91666667, 90.0, 90.0925, 90.25, 90.31472222,
+			90.5, 90.55555556, 90.60083333, 90.7175, 90.82138889, 90.94444444, 91.05472222, 91.1, 91.22972222, 91.26861111,
+			91.33333333, 91.63333333, 91.9, 92.21666667, 92.5, 92.61666667, 92.95, 93.05, 93.21666667, 93.33333333,
+			93.6675, 93.96666667, 94.08972222, 94.44166667, 94.54722222, 94.72305556, 94.84638889, 95.16305556, 95.44444444, 95.71194444,
+			95.82222222, 96.13694444, 96.23138889, 96.38888889, 96.49916667, 96.7825, 97.03416667, 97.33333333, 97.37861111, 97.50833333,
+			97.54722222, 97.61194444, 97.6575, 97.77416667, 97.87777778, 98.00083333, 98.11111111, 98.48138889, 98.5925, 98.77777778,
+			98.9075, 99.24083333, 99.53694444, 99.88888889, 100.2036111, 100.3333333, 100.3666667, 100.4222222, 100.4611111, 100.5611111,
+			100.65, 100.7555556, 100.85, 100.8888889, 101.0, 101.0925, 101.1575, 101.3241667, 101.4722222, 101.6480556,
+			101.8055556, 101.8702778, 102.0555556, 102.1111111, 102.1563889, 102.2730556, 102.3769444, 102.5, 102.6102778, 102.6555556,
+			102.7852778, 102.8241667, 102.8888889, 103.1888889, 103.4555556, 103.7722222, 104.0555556, 104.1722222, 104.5055556, 104.6055556,
+			104.7722222, 104.8888889, 105.1258333, 105.4075, 105.6591667, 105.7630556, 106.0591667, 106.1480556, 106.2963889, 106.4,
+			106.6666667, 106.9341667, 107.0444444, 107.3591667, 107.4536111, 107.6111111, 107.7213889, 108.0047222, 108.2563889, 108.5555556,
+			108.6008333, 108.7305556, 108.7694444, 108.8341667, 108.8797222, 108.9963889, 109.1, 109.2230556, 109.3333333, 109.7036111,
+			109.8147222, 110.0, 110.1297222, 110.4630556, 110.7591667, 111.1111111, 111.4258333, 111.5555556, 111.5888889, 111.6444444,
+			111.6833333, 111.7833333, 111.8722222, 111.9777778, 112.0722222, 112.1111111, 112.2222222, 112.3147222, 112.3797222, 112.5463889,
+			112.6944444, 112.8702778, 113.0277778, 113.0925, 113.2777778, 113.3333333, 113.3786111, 113.4952778, 113.5991667, 113.7222222,
+			113.8325, 113.8777778, 114.0075, 114.0463889, 114.1111111, 114.4111111, 114.6777778, 114.9944444, 115.2777778, 115.3944444,
+			115.7277778, 115.8277778, 115.9944444, 116.1111111, 116.3480556, 116.6297222, 116.8813889, 116.9852778, 117.2813889, 117.3702778,
+			117.5186111, 117.6222222, 117.8888889, 118.2230556, 118.5222222, 118.6452778, 118.9972222, 119.1027778, 119.2786111, 119.4019444,
+			119.7186111, 120.0, 120.0452778, 120.175, 120.2138889, 120.2786111, 120.3241667, 120.4408333, 120.5444444, 120.6675,
+			120.7777778, 121.1480556, 121.2591667, 121.4444444, 121.5741667, 121.9075, 122.2036111, 122.5555556, 122.8702778, 123.0,
+			123.0333333, 123.0888889, 123.1277778, 123.2277778, 123.3166667, 123.4222222, 123.5166667, 123.5555556, 123.6666667, 123.7591667,
+			123.8241667, 123.9908333, 124.1388889, 124.3147222, 124.4722222, 124.5369444, 124.7222222, 124.7777778, 124.8230556, 124.9397222,
+			125.0436111, 125.1666667, 125.2769444, 125.3222222, 125.4519444, 125.4908333, 125.5555556, 125.8555556, 126.1222222, 126.4388889,
+			126.7222222, 126.8388889, 127.1722222, 127.2722222, 127.4388889, 127.5555556, 127.7925, 128.0741667, 128.3258333, 128.4297222,
+			128.7258333, 128.8147222, 128.9630556, 129.0666667, 129.3333333, 129.6675, 129.9666667, 130.0897222, 130.4416667, 130.5472222,
+			130.7230556, 130.8463889, 131.1630556, 131.4444444, 131.7119444, 131.8222222, 132.1369444, 132.2313889, 132.3888889, 132.4991667,
+			132.7825, 133.0341667, 133.3333333, 133.7036111, 133.8147222, 134.0, 134.1297222, 134.4630556, 134.7591667, 135.1111111,
+			135.4258333, 135.5555556, 135.5888889, 135.6444444, 135.6833333, 135.7833333, 135.8722222, 135.9777778, 136.0722222, 136.1111111,
+			136.2222222, 136.3147222, 136.3797222, 136.5463889, 136.6944444, 136.8702778, 137.0277778, 137.0925, 137.2777778, 137.3333333,
+			137.3786111, 137.4952778, 137.5991667, 137.7222222, 137.8325, 137.8777778, 138.0075, 138.0463889, 138.1111111, 138.4111111,
+			138.6777778, 138.9944444, 139.2777778, 139.3944444, 139.7277778, 139.8277778, 139.9944444, 140.1111111, 140.3480556, 140.6297222,
+			140.8813889, 140.9852778, 141.2813889, 141.3702778, 141.5186111, 141.6222222, 141.8888889, 142.2230556, 142.5222222, 142.6452778,
+			142.9972222, 143.1027778, 143.2786111, 143.4019444, 143.7186111, 144.0, 144.2675, 144.3777778, 144.6925, 144.7869444,
+			144.9444444, 145.0547222, 145.3380556, 145.5897222, 145.8888889, 145.9341667, 146.0638889, 146.1027778, 146.1675, 146.2130556,
+			146.3297222, 146.4333333, 146.5563889, 146.6666667, 146.7, 146.7555556, 146.7944444, 146.8944444, 146.9833333, 147.0888889,
+			147.1833333, 147.2222222, 147.3333333, 147.4258333, 147.4908333, 147.6575, 147.8055556, 147.9813889, 148.1388889, 148.2036111,
+			148.3888889, 148.4444444, 148.4897222, 148.6063889, 148.7102778, 148.8333333, 148.9436111, 148.9888889, 149.1186111, 149.1575,
+			149.2222222, 149.5222222, 149.7888889, 150.0, 150.1055556, 150.3888889, 150.5055556, 150.8388889, 150.9388889, 151.1055556,
+			151.2222222, 151.4591667, 151.7408333, 151.9925, 152.0963889, 152.3925, 152.4813889, 152.6297222, 152.7333333, 153.0,
+			153.3341667, 153.6333333, 153.7563889, 154.1083333, 154.2138889, 154.3897222, 154.5130556, 154.8297222, 155.1111111, 155.3786111,
+			155.4888889, 155.8036111, 155.8980556, 156.0555556, 156.1658333, 156.4491667, 156.7008333, 157.0, 157.0452778, 157.175,
+			157.2138889, 157.2786111, 157.3241667, 157.4408333, 157.5444444, 157.6675, 157.7777778, 158.1480556, 158.2591667, 158.4444444,
+			158.5741667, 158.9075, 159.2036111, 159.5555556, 159.8702778, 160.0, 160.0925, 160.1575, 160.3241667, 160.4722222,
+			160.6480556, 160.8055556, 160.8702778, 161.0555556, 161.1111111, 161.1563889, 161.2730556, 161.3769444, 161.5, 161.6102778,
+			161.6555556, 161.7852778, 161.8241667, 161.8888889, 162.1888889, 162.4555556, 162.7722222, 163.0555556, 163.1722222, 163.5055556,
+			163.6055556, 163.7722222, 163.8888889, 164.1258333, 164.4075, 164.6591667, 164.7630556, 165.0591667, 165.1480556, 165.2963889,
+			165.4, 165.6666667, 166.0008333, 166.3, 166.4230556, 166.775, 166.8805556, 167.0563889, 167.1797222, 167.4963889,
+			167.7777778, 168.0452778, 168.1555556, 168.4702778, 168.5647222, 168.7222222, 168.8325, 169.1158333, 169.3675, 169.6666667,
+			169.7119444, 169.8416667, 169.8805556, 169.9452778, 169.9908333, 170.1075, 170.2111111, 170.3341667, 170.4444444, 170.8147222,
+			170.9258333, 171.1111111, 171.2408333, 171.5741667, 171.8702778, 172.2222222, 172.5369444, 172.6666667, 172.7, 172.7555556,
+			172.7944444, 172.8944444, 172.9833333, 173.0888889, 173.1833333, 173.2222222, 173.3333333, 173.3786111, 173.4952778, 173.5991667,
+			173.7222222, 173.8325, 173.8777778, 174.0075, 174.0463889, 174.1111111, 174.4111111, 174.6777778, 174.9944444, 175.2777778,
+			175.3944444, 175.7277778, 175.8277778, 175.9944444, 176.1111111, 176.3480556, 176.6297222, 176.8813889, 176.9852778, 177.2813889,
+			177.3702778, 177.5186111, 177.6222222, 177.8888889, 178.2230556, 178.5222222, 178.6452778, 178.9972222, 179.1027778, 179.2786111,
+			179.4019444, 179.7186111, 180.0, 180.2675, 180.3777778, 180.6925, 180.7869444, 180.9444444, 181.0547222, 181.3380556,
+			181.5897222, 181.8888889, 181.9341667, 182.0638889, 182.1027778, 182.1675, 182.2130556, 182.3297222, 182.4333333, 182.5563889,
+			182.6666667, 183.0369444, 183.1480556, 183.3333333, 183.4630556, 183.7963889, 184.0925, 184.4444444, 184.7591667, 184.8888889,
+			184.9222222, 184.9777778, 185.0166667, 185.1166667, 185.2055556, 185.3111111, 185.4055556, 185.4444444, 185.5555556, 185.6480556,
+			185.7130556, 185.8797222, 186.0277778, 186.2036111, 186.3611111, 186.4258333, 186.6111111, 186.6666667, 186.9666667, 187.2333333,
+			187.55, 187.8333333, 187.95, 188.2833333, 188.3833333, 188.55, 188.6666667, 188.9036111, 189.1852778, 189.4369444,
+			189.5408333, 189.8369444, 189.9258333, 190.0741667, 190.1777778, 190.4444444, 190.7786111, 191.0777778, 191.2008333, 191.5527778,
+			191.6583333, 191.8341667, 191.9575, 192.2741667, 192.5555556, 192.8230556, 192.9333333, 193.2480556, 193.3425, 193.5,
+			193.6102778, 193.8936111, 194.1452778, 194.4444444, 194.4897222, 194.6194444, 194.6583333, 194.7230556, 194.7686111, 194.8852778,
+			194.9888889, 195.1119444, 195.2222222, 195.5925, 195.7036111, 195.8888889, 196.0186111, 196.3519444, 196.6480556, 197.0,
+			197.3147222, 197.4444444, 197.4777778, 197.5333333, 197.5722222, 197.6722222, 197.7611111, 197.8666667, 197.9611111, 198.0,
+			198.1111111, 198.2036111, 198.2686111, 198.4352778, 198.5833333, 198.7591667, 198.9166667, 198.9813889, 199.1666667, 199.2222222,
+			199.2675, 199.3841667, 199.4880556, 199.6111111, 199.7213889, 199.7666667, 199.8963889, 199.9352778, 200.0, 200.2369444,
+			200.5186111, 200.7702778, 200.8741667, 201.1702778, 201.2591667, 201.4075, 201.5111111, 201.7777778, 202.1119444, 202.4111111,
+			202.5341667, 202.8861111, 202.9916667, 203.1675, 203.2908333, 203.6075, 203.8888889, 204.1563889, 204.2666667, 204.5813889,
+			204.6758333, 204.8333333, 204.9436111, 205.2269444, 205.4786111, 205.7777778, 205.8230556, 205.9527778, 205.9916667, 206.0563889,
+			206.1019444, 206.2186111, 206.3222222, 206.4452778, 206.5555556, 206.9258333, 207.0369444, 207.2222222, 207.3519444, 207.6852778,
+			207.9813889, 208.3333333, 208.6480556, 208.7777778, 208.8111111, 208.8666667, 208.9055556, 209.0055556, 209.0944444, 209.2,
+			209.2944444, 209.3333333, 209.4444444, 209.5369444, 209.6019444, 209.7686111, 209.9166667, 210.0, 210.0925, 210.25,
+			210.3147222, 210.5, 210.5555556, 210.6008333, 210.7175, 210.8213889, 210.9444444, 211.0547222, 211.1, 211.2297222,
+			211.2686111, 211.3333333, 211.6333333, 211.9, 212.2166667, 212.5, 212.6166667, 212.95, 213.05, 213.2166667,
+			213.3333333, 213.6675, 213.9666667, 214.0897222, 214.4416667, 214.5472222, 214.7230556, 214.8463889, 215.1630556, 215.4444444,
+			215.7119444, 215.8222222, 216.1369444, 216.2313889, 216.3888889, 216.4991667, 216.7825, 217.0341667, 217.3333333, 217.3786111,
+			217.5083333, 217.5472222, 217.6119444, 217.6575, 217.7741667, 217.8777778, 218.0008333, 218.1111111, 218.4813889, 218.5925,
+			218.7777778, 218.9075, 219.2408333, 219.5369444, 219.8888889, 220.2036111, 220.3333333, 220.3666667, 220.4222222, 220.4611111,
+			220.5611111, 220.65, 220.7555556, 220.85, 220.8888889, 221.0, 221.0925, 221.1575, 221.3241667, 221.4722222,
+			221.6480556, 221.8055556, 221.8702778, 222.0555556, 222.1111111, 222.1563889, 222.2730556, 222.3769444, 222.5, 222.6102778,
+			222.6555556, 222.7852778, 222.8241667, 222.8888889, 223.1888889, 223.4555556, 223.7722222, 224.0555556, 224.1722222, 224.5055556,
+			224.6055556, 224.7722222, 224.8888889, 225.1258333, 225.4075, 225.6591667, 225.7630556, 226.0591667, 226.1480556, 226.2963889,
+			226.4, 226.6666667, 226.9341667, 227.0444444, 227.3591667, 227.4536111, 227.6111111, 227.7213889, 228.0047222, 228.2563889,
+			228.5555556, 228.6008333, 228.7305556, 228.7694444, 228.8341667, 228.8797222, 228.9963889, 229.1, 229.2230556, 229.3333333,
+			229.7036111, 229.8147222, 230.0, 230.1297222, 230.4630556, 230.7591667, 231.1111111, 231.4258333, 231.5555556, 231.5888889,
+			231.6444444, 231.6833333, 231.7833333, 231.8722222, 231.9777778, 232.0722222, 232.1111111, 232.2222222, 232.3147222, 232.3797222,
+			232.5463889, 232.6944444, 232.8702778, 233.0277778, 233.0925, 233.2777778, 233.3333333, 233.3786111, 233.4952778, 233.5991667,
+			233.7222222, 233.8325, 233.8777778, 234.0075, 234.0463889, 234.1111111, 234.4111111, 234.6777778, 234.9944444, 235.2777778,
+			235.3944444, 235.7277778, 235.8277778, 235.9944444, 236.1111111, 236.3480556, 236.6297222, 236.8813889, 236.9852778, 237.2813889,
+			237.3702778, 237.5186111, 237.6222222, 237.8888889, 238.2230556, 238.5222222, 238.6452778, 238.9972222, 239.1027778, 239.2786111,
+			239.4019444, 239.7186111, 240.0, 240.0452778, 240.175, 240.2138889, 240.2786111, 240.3241667, 240.4408333, 240.5444444,
+			240.6675, 240.7777778, 241.1480556, 241.2591667, 241.4444444, 241.5741667, 241.9075, 242.2036111, 242.5555556, 242.8702778,
+			243.0, 243.0333333, 243.0888889, 243.1277778, 243.2277778, 243.3166667, 243.4222222, 243.5166667, 243.5555556, 243.6666667,
+			243.7591667, 243.8241667, 243.9908333, 244.1388889, 244.3147222, 244.4722222, 244.5369444, 244.7222222, 244.7777778, 244.8230556,
+			244.9397222, 245.0436111, 245.1666667, 245.2769444, 245.3222222, 245.4519444, 245.4908333, 245.5555556, 245.8555556, 246.1222222,
+			246.4388889, 246.7222222, 246.8388889, 247.1722222, 247.2722222, 247.4388889, 247.5555556, 247.7925, 248.0741667, 248.3258333,
+			248.4297222, 248.7258333, 248.8147222, 248.9630556, 249.0666667, 249.3333333, 249.6675, 249.9666667, 250.0897222, 250.4416667,
+			250.5472222, 250.7230556, 250.8463889, 251.1630556, 251.4444444, 251.7119444, 251.8222222, 252.1369444, 252.2313889, 252.3888889,
+			252.4991667, 252.7825, 253.0341667, 253.3333333, 253.7036111, 253.8147222, 254.0, 254.1297222, 254.4630556, 254.7591667,
+			255.1111111, 255.4258333, 255.5555556, 255.5888889, 255.6444444, 255.6833333, 255.7833333, 255.8722222, 255.9777778, 256.0722222,
+			256.1111111, 256.2222222, 256.3147222, 256.3797222, 256.5463889, 256.6944444, 256.8702778, 257.0277778, 257.0925, 257.2777778,
+			257.3333333, 257.3786111, 257.4952778, 257.5991667, 257.7222222, 257.8325, 257.8777778, 258.0075, 258.0463889, 258.1111111,
+			258.4111111, 258.6777778, 258.9944444, 259.2777778, 259.3944444, 259.7277778, 259.8277778, 259.9944444, 260.1111111, 260.3480556,
+			260.6297222, 260.8813889, 260.9852778, 261.2813889, 261.3702778, 261.5186111, 261.6222222, 261.8888889, 262.2230556, 262.5222222,
+			262.6452778, 262.9972222, 263.1027778, 263.2786111, 263.4019444, 263.7186111, 264.0, 264.2675, 264.3777778, 264.6925,
+			264.7869444, 264.9444444, 265.0547222, 265.3380556, 265.5897222, 265.8888889, 265.9341667, 266.0638889, 266.1027778, 266.1675,
+			266.2130556, 266.3297222, 266.4333333, 266.5563889, 266.6666667, 266.7, 266.7555556, 266.7944444, 266.8944444, 266.9833333,
+			267.0888889, 267.1833333, 267.2222222, 267.3333333, 267.4258333, 267.4908333, 267.6575, 267.8055556, 267.9813889, 268.1388889,
+			268.2036111, 268.3888889, 268.4444444, 268.4897222, 268.6063889, 268.7102778, 268.8333333, 268.9436111, 268.9888889, 269.1186111,
+			269.1575, 269.2222222, 269.5222222, 269.7888889, 270.0, 270.1055556, 270.3888889, 270.5055556, 270.8388889, 270.9388889,
+			271.1055556, 271.2222222, 271.4591667, 271.7408333, 271.9925, 272.0963889, 272.3925, 272.4813889, 272.6297222, 272.7333333,
+			273.0, 273.3341667, 273.6333333, 273.7563889, 274.1083333, 274.2138889, 274.3897222, 274.5130556, 274.8297222, 275.1111111,
+			275.3786111, 275.4888889, 275.8036111, 275.8980556, 276.0555556, 276.1658333, 276.4491667, 276.7008333, 277.0, 277.0452778,
+			277.175, 277.2138889, 277.2786111, 277.3241667, 277.4408333, 277.5444444, 277.6675, 277.7777778, 278.1480556, 278.2591667,
+			278.4444444, 278.5741667, 278.9075, 279.2036111, 279.5555556, 279.8702778, 280.0, 280.0925, 280.1575, 280.3241667,
+			280.4722222, 280.6480556, 280.8055556, 280.8702778, 281.0555556, 281.1111111, 281.1563889, 281.2730556, 281.3769444, 281.5,
+			281.6102778, 281.6555556, 281.7852778, 281.8241667, 281.8888889, 282.1888889, 282.4555556, 282.7722222, 283.0555556, 283.1722222,
+			283.5055556, 283.6055556, 283.7722222, 283.8888889, 284.1258333, 284.4075, 284.6591667, 284.7630556, 285.0591667, 285.1480556,
+			285.2963889, 285.4, 285.6666667, 286.0008333, 286.3, 286.4230556, 286.775, 286.8805556, 287.0563889, 287.1797222,
+			287.4963889, 287.7777778, 288.0452778, 288.1555556, 288.4702778, 288.5647222, 288.7222222, 288.8325, 289.1158333, 289.3675,
+			289.6666667, 289.7119444, 289.8416667, 289.8805556, 289.9452778, 289.9908333, 290.1075, 290.2111111, 290.3341667, 290.4444444,
+			290.8147222, 290.9258333, 291.1111111, 291.2408333, 291.5741667, 291.8702778, 292.2222222, 292.5369444, 292.6666667, 292.7,
+			292.7555556, 292.7944444, 292.8944444, 292.9833333, 293.0888889, 293.1833333, 293.2222222, 293.3333333, 293.3786111, 293.4952778,
+			293.5991667, 293.7222222, 293.8325, 293.8777778, 294.0075, 294.0463889, 294.1111111, 294.4111111, 294.6777778, 294.9944444,
+			295.2777778, 295.3944444, 295.7277778, 295.8277778, 295.9944444, 296.1111111, 296.3480556, 296.6297222, 296.8813889, 296.9852778,
+			297.2813889, 297.3702778, 297.5186111, 297.6222222, 297.8888889, 298.2230556, 298.5222222, 298.6452778, 298.9972222, 299.1027778,
+			299.2786111, 299.4019444, 299.7186111, 300.0, 300.2675, 300.3777778, 300.6925, 300.7869444, 300.9444444, 301.0547222,
+			301.3380556, 301.5897222, 301.8888889, 301.9341667, 302.0638889, 302.1027778, 302.1675, 302.2130556, 302.3297222, 302.4333333,
+			302.5563889, 302.6666667, 303.0369444, 303.1480556, 303.3333333, 303.4630556, 303.7963889, 304.0925, 304.4444444, 304.7591667,
+			304.8888889, 304.9222222, 304.9777778, 305.0166667, 305.1166667, 305.2055556, 305.3111111, 305.4055556, 305.4444444, 305.5555556,
+			305.6480556, 305.7130556, 305.8797222, 306.0277778, 306.2036111, 306.3611111, 306.4258333, 306.6111111, 306.6666667, 306.9666667,
+			307.2333333, 307.55, 307.8333333, 307.95, 308.2833333, 308.3833333, 308.55, 308.6666667, 308.9036111, 309.1852778,
+			309.4369444, 309.5408333, 309.8369444, 309.9258333, 310.0741667, 310.1777778, 310.4444444, 310.7786111, 311.0777778, 311.2008333,
+			311.5527778, 311.6583333, 311.8341667, 311.9575, 312.2741667, 312.5555556, 312.8230556, 312.9333333, 313.2480556, 313.3425,
+			313.5, 313.6102778, 313.8936111, 314.1452778, 314.4444444, 314.4897222, 314.6194444, 314.6583333, 314.7230556, 314.7686111,
+			314.8852778, 314.9888889, 315.1119444, 315.2222222, 315.5925, 315.7036111, 315.8888889, 316.0186111, 316.3519444, 316.6480556,
+			317.0, 317.3147222, 317.4444444, 317.4777778, 317.5333333, 317.5722222, 317.6722222, 317.7611111, 317.8666667, 317.9611111,
+			318.0, 318.1111111, 318.2036111, 318.2686111, 318.4352778, 318.5833333, 318.7591667, 318.9166667, 318.9813889, 319.1666667,
+			319.2222222, 319.2675, 319.3841667, 319.4880556, 319.6111111, 319.7213889, 319.7666667, 319.8963889, 319.9352778, 320.0,
+			320.2369444, 320.5186111, 320.7702778, 320.8741667, 321.1702778, 321.2591667, 321.4075, 321.5111111, 321.7777778, 322.1119444,
+			322.4111111, 322.5341667, 322.8861111, 322.9916667, 323.1675, 323.2908333, 323.6075, 323.8888889, 324.1563889, 324.2666667,
+			324.5813889, 324.6758333, 324.8333333, 324.9436111, 325.2269444, 325.4786111, 325.7777778, 325.8230556, 325.9527778, 325.9916667,
+			326.0563889, 326.1019444, 326.2186111, 326.3222222, 326.4452778, 326.5555556, 326.9258333, 327.0369444, 327.2222222, 327.3519444,
+			327.6852778, 327.9813889, 328.3333333, 328.6480556, 328.7777778, 328.8111111, 328.8666667, 328.9055556, 329.0055556, 329.0944444,
+			329.2, 329.2944444, 329.3333333, 329.4444444, 329.5369444, 329.6019444, 329.7686111, 329.9166667, 330.0, 330.0925,
+			330.25, 330.3147222, 330.5, 330.5555556, 330.6008333, 330.7175, 330.8213889, 330.9444444, 331.0547222, 331.1,
+			331.2297222, 331.2686111, 331.3333333, 331.6333333, 331.9, 332.2166667, 332.5, 332.6166667, 332.95, 333.05,
+			333.2166667, 333.3333333, 333.6675, 333.9666667, 334.0897222, 334.4416667, 334.5472222, 334.7230556, 334.8463889, 335.1630556,
+			335.4444444, 335.7119444, 335.8222222, 336.1369444, 336.2313889, 336.3888889, 336.4991667, 336.7825, 337.0341667, 337.3333333,
+			337.3786111, 337.5083333, 337.5472222, 337.6119444, 337.6575, 337.7741667, 337.8777778, 338.0008333, 338.1111111, 338.4813889,
+			338.5925, 338.7777778, 338.9075, 339.2408333, 339.5369444, 339.8888889, 340.2036111, 340.3333333, 340.3666667, 340.4222222,
+			340.4611111, 340.5611111, 340.65, 340.7555556, 340.85, 340.8888889, 341.0, 341.0925, 341.1575, 341.3241667,
+			341.4722222, 341.6480556, 341.8055556, 341.8702778, 342.0555556, 342.1111111, 342.1563889, 342.2730556, 342.3769444, 342.5,
+			342.6102778, 342.6555556, 342.7852778, 342.8241667, 342.8888889, 343.1888889, 343.4555556, 343.7722222, 344.0555556, 344.1722222,
+			344.5055556, 344.6055556, 344.7722222, 344.8888889, 345.1258333, 345.4075, 345.6591667, 345.7630556, 346.0591667, 346.1480556,
+			346.2963889, 346.4, 346.6666667, 346.9341667, 347.0444444, 347.3591667, 347.4536111, 347.6111111, 347.7213889, 348.0047222,
+			348.2563889, 348.5555556, 348.6008333, 348.7305556, 348.7694444, 348.8341667, 348.8797222, 348.9963889, 349.1, 349.2230556,
+			349.3333333, 349.7036111, 349.8147222, 350.0, 350.1297222, 350.4630556, 350.7591667, 351.1111111, 351.4258333, 351.5555556,
+			351.5888889, 351.6444444, 351.6833333, 351.7833333, 351.8722222, 351.9777778, 352.0722222, 352.1111111, 352.2222222, 352.3147222,
+			352.3797222, 352.5463889, 352.6944444, 352.8702778, 353.0277778, 353.0925, 353.2777778, 353.3333333, 353.3786111, 353.4952778,
+			353.5991667, 353.7222222, 353.8325, 353.8777778, 354.0075, 354.0463889, 354.1111111, 354.4111111, 354.6777778, 354.9944444,
+			355.2777778, 355.3944444, 355.7283333, 355.8277778, 355.9944444, 356.1111111, 356.3480556, 356.6297222, 356.8813889, 356.9852778,
+			357.2813889, 357.3702778, 357.5186111, 357.6222222, 357.8888889, 358.2230556, 358.5222222, 358.6452778, 358.9972222, 359.1027778,
+			359.2786111, 359.4019444, 359.7186111, 360.0
+		};
+		dt = new DataTable();
+		TransitPos = new double[101];
+		TransitPosID = new int[101];
+		DatatableSort = new DataTable();
+		InitializeComponent();
+	}
+
+	[DebuggerNonUserCode]
+	protected override void Dispose(bool disposing)
+	{
+		try
+		{
+			if ((disposing && components != null) ? true : false)
+			{
+				components.Dispose();
+			}
+		}
+		finally
+		{
+			((Form)this).Dispose(disposing);
+		}
+	}
+
+	[DebuggerStepThrough]
+	private void InitializeComponent()
+	{
+		//IL_0001: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0007: Expected O, but got Unknown
+		//IL_0007: Unknown result type (might be due to invalid IL or missing references)
+		//IL_000d: Expected O, but got Unknown
+		//IL_000d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0013: Expected O, but got Unknown
+		//IL_0013: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0019: Expected O, but got Unknown
+		//IL_001a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0024: Expected O, but got Unknown
+		//IL_0026: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0030: Expected O, but got Unknown
+		//IL_0032: Unknown result type (might be due to invalid IL or missing references)
+		//IL_003c: Expected O, but got Unknown
+		//IL_003e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0048: Expected O, but got Unknown
+		//IL_004a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0054: Expected O, but got Unknown
+		//IL_0056: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0060: Expected O, but got Unknown
+		//IL_0062: Unknown result type (might be due to invalid IL or missing references)
+		//IL_006c: Expected O, but got Unknown
+		//IL_006e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0078: Expected O, but got Unknown
+		//IL_007a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0084: Expected O, but got Unknown
+		//IL_0086: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0090: Expected O, but got Unknown
+		//IL_0092: Unknown result type (might be due to invalid IL or missing references)
+		//IL_009c: Expected O, but got Unknown
+		//IL_009e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00a8: Expected O, but got Unknown
+		//IL_00aa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00b4: Expected O, but got Unknown
+		//IL_00b6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00c0: Expected O, but got Unknown
+		//IL_00c2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00cc: Expected O, but got Unknown
+		//IL_00ce: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00d8: Expected O, but got Unknown
+		//IL_00da: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00e4: Expected O, but got Unknown
+		//IL_00e6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00f0: Expected O, but got Unknown
+		//IL_00f2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00fc: Expected O, but got Unknown
+		//IL_00fe: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0108: Expected O, but got Unknown
+		//IL_010a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0114: Expected O, but got Unknown
+		//IL_0116: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0120: Expected O, but got Unknown
+		//IL_0122: Unknown result type (might be due to invalid IL or missing references)
+		//IL_012c: Expected O, but got Unknown
+		//IL_012e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0138: Expected O, but got Unknown
+		//IL_013a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0144: Expected O, but got Unknown
+		//IL_0146: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0150: Expected O, but got Unknown
+		//IL_0152: Unknown result type (might be due to invalid IL or missing references)
+		//IL_015c: Expected O, but got Unknown
+		//IL_015e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0168: Expected O, but got Unknown
+		//IL_016a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0174: Expected O, but got Unknown
+		//IL_0176: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0180: Expected O, but got Unknown
+		//IL_0182: Unknown result type (might be due to invalid IL or missing references)
+		//IL_018c: Expected O, but got Unknown
+		//IL_018e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0198: Expected O, but got Unknown
+		//IL_019a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01a4: Expected O, but got Unknown
+		//IL_01a6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01b0: Expected O, but got Unknown
+		//IL_01b2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01bc: Expected O, but got Unknown
+		//IL_01be: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01c8: Expected O, but got Unknown
+		//IL_01ca: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01d4: Expected O, but got Unknown
+		//IL_01d6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01e0: Expected O, but got Unknown
+		//IL_01e2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01ec: Expected O, but got Unknown
+		//IL_01ee: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01f8: Expected O, but got Unknown
+		//IL_01fa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0204: Expected O, but got Unknown
+		//IL_0206: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0210: Expected O, but got Unknown
+		//IL_0212: Unknown result type (might be due to invalid IL or missing references)
+		//IL_021c: Expected O, but got Unknown
+		//IL_02da: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02e4: Expected O, but got Unknown
+		//IL_03fe: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0408: Expected O, but got Unknown
+		//IL_04c2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04cc: Expected O, but got Unknown
+		//IL_051b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0525: Expected O, but got Unknown
+		//IL_08a8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08b2: Expected O, but got Unknown
+		//IL_0955: Unknown result type (might be due to invalid IL or missing references)
+		//IL_095f: Expected O, but got Unknown
+		//IL_0a02: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a0c: Expected O, but got Unknown
+		//IL_0aaf: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ab9: Expected O, but got Unknown
+		//IL_0b4f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b59: Expected O, but got Unknown
+		//IL_0bfc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c06: Expected O, but got Unknown
+		//IL_0ca9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0cb3: Expected O, but got Unknown
+		//IL_0d56: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d60: Expected O, but got Unknown
+		//IL_0e03: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e0d: Expected O, but got Unknown
+		//IL_0eb1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ebb: Expected O, but got Unknown
+		//IL_0f5f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f69: Expected O, but got Unknown
+		//IL_100d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1017: Expected O, but got Unknown
+		//IL_10bb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10c5: Expected O, but got Unknown
+		//IL_1169: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1173: Expected O, but got Unknown
+		//IL_1217: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1221: Expected O, but got Unknown
+		//IL_12c5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12cf: Expected O, but got Unknown
+		//IL_1373: Unknown result type (might be due to invalid IL or missing references)
+		//IL_137d: Expected O, but got Unknown
+		//IL_1421: Unknown result type (might be due to invalid IL or missing references)
+		//IL_142b: Expected O, but got Unknown
+		//IL_14cf: Unknown result type (might be due to invalid IL or missing references)
+		//IL_14d9: Expected O, but got Unknown
+		//IL_157d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1587: Expected O, but got Unknown
+		//IL_162b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1635: Expected O, but got Unknown
+		//IL_16d9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_16e3: Expected O, but got Unknown
+		//IL_178b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1795: Expected O, but got Unknown
+		//IL_18e1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_18eb: Expected O, but got Unknown
+		//IL_19d8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_19e2: Expected O, but got Unknown
+		DataGridViewCellStyle val = new DataGridViewCellStyle();
+		DataGridViewCellStyle val2 = new DataGridViewCellStyle();
+		DataGridViewCellStyle val3 = new DataGridViewCellStyle();
+		DataGridViewCellStyle val4 = new DataGridViewCellStyle();
+		DgvPrograssionTableFull = new DataGridView();
+		GroupBox2 = new GroupBox();
+		TxtBirthSecond = new TextBox();
+		TxtBirthMinute = new TextBox();
+		TxtBirthHour = new TextBox();
+		TxtWeekDay = new TextBox();
+		TxtBirthYear = new TextBox();
+		TxtBirthMonth = new TextBox();
+		TxtBirthDay = new TextBox();
+		TxtBirthPlace = new TextBox();
+		TxtTcMM = new TextBox();
+		TxtTcHH = new TextBox();
+		TxtTcPM = new TextBox();
+		TxtTzMM = new TextBox();
+		TxtTzHH = new TextBox();
+		TxtTzPM = new TextBox();
+		TxtLonEW = new TextBox();
+		TxtLonSec = new TextBox();
+		TxtLonMin = new TextBox();
+		TxtLonDeg = new TextBox();
+		TxtLatNS = new TextBox();
+		TxtLatSec = new TextBox();
+		TxtLatMin = new TextBox();
+		TxtLatDeg = new TextBox();
+		CmbRot = new ComboBox();
+		cmbMF = new ComboBox();
+		txtName = new TextBox();
+		BtnRun = new Button();
+		PrnDocA4 = new PrintDocument();
+		BtnPrint = new Button();
+		DataGridViewTextBoxColumn32 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn33 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn34 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn35 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn36 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn38 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn40 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn42 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn43 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn44 = new DataGridViewTextBoxColumn();
+		DataGridViewTextBoxColumn45 = new DataGridViewTextBoxColumn();
+		Column4 = new DataGridViewTextBoxColumn();
+		Column1 = new DataGridViewTextBoxColumn();
+		((ISupportInitialize)DgvPrograssionTableFull).BeginInit();
+		((Control)GroupBox2).SuspendLayout();
+		((Control)this).SuspendLayout();
+		DgvPrograssionTableFull.AllowUserToAddRows = false;
+		DgvPrograssionTableFull.AllowUserToDeleteRows = false;
+		DgvPrograssionTableFull.AllowUserToResizeColumns = false;
+		DgvPrograssionTableFull.AllowUserToResizeRows = false;
+		val.BackColor = Color.FromArgb(255, 255, 128);
+		DgvPrograssionTableFull.AlternatingRowsDefaultCellStyle = val;
+		DgvPrograssionTableFull.AutoSizeColumnsMode = (DataGridViewAutoSizeColumnsMode)16;
+		DgvPrograssionTableFull.BackgroundColor = SystemColors.ButtonHighlight;
+		val2.Alignment = (DataGridViewContentAlignment)16;
+		val2.BackColor = Color.MediumSpringGreen;
+		val2.Font = new Font("Microsoft Sans Serif", 8.25f, (FontStyle)0, (GraphicsUnit)3, (byte)0);
+		val2.ForeColor = SystemColors.WindowText;
+		val2.SelectionBackColor = SystemColors.Highlight;
+		val2.SelectionForeColor = SystemColors.HighlightText;
+		val2.WrapMode = (DataGridViewTriState)1;
+		DgvPrograssionTableFull.ColumnHeadersDefaultCellStyle = val2;
+		DgvPrograssionTableFull.ColumnHeadersHeight = 22;
+		DgvPrograssionTableFull.Columns.AddRange((DataGridViewColumn[])(object)new DataGridViewColumn[13]
+		{
+			(DataGridViewColumn)DataGridViewTextBoxColumn32,
+			(DataGridViewColumn)DataGridViewTextBoxColumn33,
+			(DataGridViewColumn)DataGridViewTextBoxColumn34,
+			(DataGridViewColumn)DataGridViewTextBoxColumn35,
+			(DataGridViewColumn)DataGridViewTextBoxColumn36,
+			(DataGridViewColumn)DataGridViewTextBoxColumn38,
+			(DataGridViewColumn)DataGridViewTextBoxColumn40,
+			(DataGridViewColumn)DataGridViewTextBoxColumn42,
+			(DataGridViewColumn)DataGridViewTextBoxColumn43,
+			(DataGridViewColumn)DataGridViewTextBoxColumn44,
+			(DataGridViewColumn)DataGridViewTextBoxColumn45,
+			(DataGridViewColumn)Column4,
+			(DataGridViewColumn)Column1
+		});
+		val3.Alignment = (DataGridViewContentAlignment)16;
+		val3.BackColor = SystemColors.Window;
+		val3.Font = new Font("Microsoft Sans Serif", 8.25f, (FontStyle)0, (GraphicsUnit)3, (byte)0);
+		val3.ForeColor = SystemColors.ControlText;
+		val3.SelectionBackColor = Color.White;
+		val3.SelectionForeColor = Color.Black;
+		val3.WrapMode = (DataGridViewTriState)2;
+		DgvPrograssionTableFull.DefaultCellStyle = val3;
+		DgvPrograssionTableFull.EditMode = (DataGridViewEditMode)1;
+		DgvPrograssionTableFull.GridColor = Color.FromArgb(255, 192, 255);
+		DataGridView dgvPrograssionTableFull = DgvPrograssionTableFull;
+		Point location = new Point(12, 87);
+		((Control)dgvPrograssionTableFull).Location = location;
+		((Control)DgvPrograssionTableFull).Name = "DgvPrograssionTableFull";
+		DgvPrograssionTableFull.ReadOnly = true;
+		DgvPrograssionTableFull.RowHeadersVisible = false;
+		val4.Font = new Font("Microsoft Sans Serif", 8.25f, (FontStyle)0, (GraphicsUnit)3, (byte)0);
+		val4.ForeColor = Color.Black;
+		val4.SelectionBackColor = Color.White;
+		val4.SelectionForeColor = Color.Black;
+		DgvPrograssionTableFull.RowsDefaultCellStyle = val4;
+		DgvPrograssionTableFull.RowTemplate.DefaultCellStyle.Font = new Font("Microsoft Sans Serif", 9.5f, (FontStyle)0, (GraphicsUnit)3, (byte)0);
+		DgvPrograssionTableFull.RowTemplate.DefaultCellStyle.SelectionBackColor = Color.White;
+		DgvPrograssionTableFull.RowTemplate.DefaultCellStyle.SelectionForeColor = Color.Black;
+		DgvPrograssionTableFull.RowTemplate.Height = 16;
+		DgvPrograssionTableFull.ScrollBars = (ScrollBars)2;
+		DgvPrograssionTableFull.SelectionMode = (DataGridViewSelectionMode)1;
+		DgvPrograssionTableFull.ShowCellToolTips = false;
+		DataGridView dgvPrograssionTableFull2 = DgvPrograssionTableFull;
+		Size size = new Size(663, 498);
+		((Control)dgvPrograssionTableFull2).Size = size;
+		((Control)DgvPrograssionTableFull).TabIndex = 152;
+		((Control)DgvPrograssionTableFull).TabStop = false;
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthSecond);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthMinute);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthHour);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtWeekDay);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthYear);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthMonth);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthDay);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtBirthPlace);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTcMM);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTcHH);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTcPM);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTzMM);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTzHH);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtTzPM);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLonEW);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLonSec);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLonMin);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLonDeg);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLatNS);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLatSec);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLatMin);
+		((Control)GroupBox2).Controls.Add((Control)(object)TxtLatDeg);
+		((Control)GroupBox2).Controls.Add((Control)(object)CmbRot);
+		((Control)GroupBox2).Controls.Add((Control)(object)cmbMF);
+		((Control)GroupBox2).Controls.Add((Control)(object)txtName);
+		((Control)GroupBox2).ForeColor = SystemColors.ActiveCaptionText;
+		GroupBox groupBox = GroupBox2;
+		location = new Point(12, 12);
+		((Control)groupBox).Location = location;
+		((Control)GroupBox2).Name = "GroupBox2";
+		GroupBox groupBox2 = GroupBox2;
+		size = new Size(513, 63);
+		((Control)groupBox2).Size = size;
+		((Control)GroupBox2).TabIndex = 153;
+		GroupBox2.TabStop = false;
+		((TextBoxBase)TxtBirthSecond).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthSecond).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthSecond).ForeColor = Color.Red;
+		TextBox txtBirthSecond = TxtBirthSecond;
+		location = new Point(433, 11);
+		((Control)txtBirthSecond).Location = location;
+		((Control)TxtBirthSecond).Name = "TxtBirthSecond";
+		TextBox txtBirthSecond2 = TxtBirthSecond;
+		size = new Size(25, 22);
+		((Control)txtBirthSecond2).Size = size;
+		((Control)TxtBirthSecond).TabIndex = 8;
+		TxtBirthSecond.Text = "25";
+		TxtBirthSecond.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthMinute).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthMinute).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthMinute).ForeColor = Color.Red;
+		TextBox txtBirthMinute = TxtBirthMinute;
+		location = new Point(409, 11);
+		((Control)txtBirthMinute).Location = location;
+		((Control)TxtBirthMinute).Name = "TxtBirthMinute";
+		TextBox txtBirthMinute2 = TxtBirthMinute;
+		size = new Size(25, 22);
+		((Control)txtBirthMinute2).Size = size;
+		((Control)TxtBirthMinute).TabIndex = 7;
+		TxtBirthMinute.Text = "59";
+		TxtBirthMinute.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthHour).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthHour).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthHour).ForeColor = Color.Red;
+		TextBox txtBirthHour = TxtBirthHour;
+		location = new Point(385, 11);
+		((Control)txtBirthHour).Location = location;
+		((Control)TxtBirthHour).Name = "TxtBirthHour";
+		TextBox txtBirthHour2 = TxtBirthHour;
+		size = new Size(25, 22);
+		((Control)txtBirthHour2).Size = size;
+		((Control)TxtBirthHour).TabIndex = 6;
+		TxtBirthHour.Text = "03";
+		TxtBirthHour.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtWeekDay).BorderStyle = (BorderStyle)1;
+		((Control)TxtWeekDay).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtWeekDay).ForeColor = Color.Red;
+		TextBox txtWeekDay = TxtWeekDay;
+		location = new Point(322, 11);
+		((Control)txtWeekDay).Location = location;
+		((Control)TxtWeekDay).Name = "TxtWeekDay";
+		TextBox txtWeekDay2 = TxtWeekDay;
+		size = new Size(55, 22);
+		((Control)txtWeekDay2).Size = size;
+		((Control)TxtWeekDay).TabIndex = 171;
+		TxtWeekDay.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthYear).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthYear).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthYear).ForeColor = Color.Red;
+		TextBox txtBirthYear = TxtBirthYear;
+		location = new Point(268, 11);
+		((Control)txtBirthYear).Location = location;
+		((Control)TxtBirthYear).Name = "TxtBirthYear";
+		TextBox txtBirthYear2 = TxtBirthYear;
+		size = new Size(49, 22);
+		((Control)txtBirthYear2).Size = size;
+		((Control)TxtBirthYear).TabIndex = 5;
+		TxtBirthYear.Text = "1964";
+		TxtBirthYear.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthMonth).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthMonth).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthMonth).ForeColor = Color.Red;
+		TextBox txtBirthMonth = TxtBirthMonth;
+		location = new Point(243, 11);
+		((Control)txtBirthMonth).Location = location;
+		((Control)TxtBirthMonth).Name = "TxtBirthMonth";
+		TextBox txtBirthMonth2 = TxtBirthMonth;
+		size = new Size(25, 22);
+		((Control)txtBirthMonth2).Size = size;
+		((Control)TxtBirthMonth).TabIndex = 4;
+		TxtBirthMonth.Text = "01";
+		TxtBirthMonth.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthDay).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthDay).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthDay).ForeColor = Color.Red;
+		TextBox txtBirthDay = TxtBirthDay;
+		location = new Point(218, 11);
+		((Control)txtBirthDay).Location = location;
+		((Control)TxtBirthDay).Name = "TxtBirthDay";
+		TextBox txtBirthDay2 = TxtBirthDay;
+		size = new Size(25, 22);
+		((Control)txtBirthDay2).Size = size;
+		((Control)TxtBirthDay).TabIndex = 3;
+		TxtBirthDay.Text = "05";
+		TxtBirthDay.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtBirthPlace).BorderStyle = (BorderStyle)1;
+		((Control)TxtBirthPlace).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtBirthPlace).ForeColor = Color.Red;
+		TextBox txtBirthPlace = TxtBirthPlace;
+		location = new Point(5, 36);
+		((Control)txtBirthPlace).Location = location;
+		((Control)TxtBirthPlace).Name = "TxtBirthPlace";
+		TextBox txtBirthPlace2 = TxtBirthPlace;
+		size = new Size(132, 22);
+		((Control)txtBirthPlace2).Size = size;
+		((Control)TxtBirthPlace).TabIndex = 10;
+		TxtBirthPlace.Text = "Bodinayakkanur, TamilNadu, India";
+		TxtBirthPlace.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTcMM).BorderStyle = (BorderStyle)1;
+		((Control)TxtTcMM).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTcMM).ForeColor = Color.Red;
+		TextBox txtTcMM = TxtTcMM;
+		location = new Point(482, 36);
+		((Control)txtTcMM).Location = location;
+		((Control)TxtTcMM).Name = "TxtTcMM";
+		TextBox txtTcMM2 = TxtTcMM;
+		size = new Size(25, 22);
+		((Control)txtTcMM2).Size = size;
+		((Control)TxtTcMM).TabIndex = 24;
+		TxtTcMM.Text = "00";
+		TxtTcMM.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTcHH).BorderStyle = (BorderStyle)1;
+		((Control)TxtTcHH).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTcHH).ForeColor = Color.Red;
+		TextBox txtTcHH = TxtTcHH;
+		location = new Point(457, 36);
+		((Control)txtTcHH).Location = location;
+		((Control)TxtTcHH).Name = "TxtTcHH";
+		TextBox txtTcHH2 = TxtTcHH;
+		size = new Size(25, 22);
+		((Control)txtTcHH2).Size = size;
+		((Control)TxtTcHH).TabIndex = 23;
+		TxtTcHH.Text = "00";
+		TxtTcHH.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTcPM).BorderStyle = (BorderStyle)1;
+		((Control)TxtTcPM).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTcPM).ForeColor = Color.Red;
+		TextBox txtTcPM = TxtTcPM;
+		location = new Point(432, 36);
+		((Control)txtTcPM).Location = location;
+		((Control)TxtTcPM).Name = "TxtTcPM";
+		TextBox txtTcPM2 = TxtTcPM;
+		size = new Size(25, 22);
+		((Control)txtTcPM2).Size = size;
+		((Control)TxtTcPM).TabIndex = 22;
+		TxtTcPM.Text = "+";
+		TxtTcPM.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTzMM).BorderStyle = (BorderStyle)1;
+		((Control)TxtTzMM).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTzMM).ForeColor = Color.Red;
+		TextBox txtTzMM = TxtTzMM;
+		location = new Point(396, 36);
+		((Control)txtTzMM).Location = location;
+		((Control)TxtTzMM).Name = "TxtTzMM";
+		TextBox txtTzMM2 = TxtTzMM;
+		size = new Size(25, 22);
+		((Control)txtTzMM2).Size = size;
+		((Control)TxtTzMM).TabIndex = 21;
+		TxtTzMM.Text = "30";
+		TxtTzMM.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTzHH).BorderStyle = (BorderStyle)1;
+		((Control)TxtTzHH).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTzHH).ForeColor = Color.Red;
+		TextBox txtTzHH = TxtTzHH;
+		location = new Point(371, 36);
+		((Control)txtTzHH).Location = location;
+		((Control)TxtTzHH).Name = "TxtTzHH";
+		TextBox txtTzHH2 = TxtTzHH;
+		size = new Size(25, 22);
+		((Control)txtTzHH2).Size = size;
+		((Control)TxtTzHH).TabIndex = 20;
+		TxtTzHH.Text = "05";
+		TxtTzHH.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtTzPM).BorderStyle = (BorderStyle)1;
+		((Control)TxtTzPM).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtTzPM).ForeColor = Color.Red;
+		TextBox txtTzPM = TxtTzPM;
+		location = new Point(346, 36);
+		((Control)txtTzPM).Location = location;
+		((Control)TxtTzPM).Name = "TxtTzPM";
+		TextBox txtTzPM2 = TxtTzPM;
+		size = new Size(25, 22);
+		((Control)txtTzPM2).Size = size;
+		((Control)TxtTzPM).TabIndex = 19;
+		TxtTzPM.Text = "+";
+		TxtTzPM.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLonEW).BorderStyle = (BorderStyle)1;
+		((Control)TxtLonEW).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLonEW).ForeColor = Color.Red;
+		TextBox txtLonEW = TxtLonEW;
+		location = new Point(316, 36);
+		((Control)txtLonEW).Location = location;
+		((Control)TxtLonEW).Name = "TxtLonEW";
+		TextBox txtLonEW2 = TxtLonEW;
+		size = new Size(25, 22);
+		((Control)txtLonEW2).Size = size;
+		((Control)TxtLonEW).TabIndex = 18;
+		TxtLonEW.Text = "E";
+		TxtLonEW.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLonSec).BorderStyle = (BorderStyle)1;
+		((Control)TxtLonSec).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLonSec).ForeColor = Color.Red;
+		TextBox txtLonSec = TxtLonSec;
+		location = new Point(291, 36);
+		((Control)txtLonSec).Location = location;
+		((Control)TxtLonSec).Name = "TxtLonSec";
+		TextBox txtLonSec2 = TxtLonSec;
+		size = new Size(25, 22);
+		((Control)txtLonSec2).Size = size;
+		((Control)TxtLonSec).TabIndex = 17;
+		TxtLonSec.Text = "00";
+		TxtLonSec.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLonMin).BorderStyle = (BorderStyle)1;
+		((Control)TxtLonMin).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLonMin).ForeColor = Color.Red;
+		TextBox txtLonMin = TxtLonMin;
+		location = new Point(267, 36);
+		((Control)txtLonMin).Location = location;
+		((Control)TxtLonMin).Name = "TxtLonMin";
+		TextBox txtLonMin2 = TxtLonMin;
+		size = new Size(25, 22);
+		((Control)txtLonMin2).Size = size;
+		((Control)TxtLonMin).TabIndex = 16;
+		TxtLonMin.Text = "21";
+		TxtLonMin.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLonDeg).BorderStyle = (BorderStyle)1;
+		((Control)TxtLonDeg).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLonDeg).ForeColor = Color.Red;
+		TextBox txtLonDeg = TxtLonDeg;
+		location = new Point(242, 36);
+		((Control)txtLonDeg).Location = location;
+		((Control)TxtLonDeg).Name = "TxtLonDeg";
+		TextBox txtLonDeg2 = TxtLonDeg;
+		size = new Size(25, 22);
+		((Control)txtLonDeg2).Size = size;
+		((Control)TxtLonDeg).TabIndex = 15;
+		TxtLonDeg.Text = "77";
+		TxtLonDeg.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLatNS).BorderStyle = (BorderStyle)1;
+		((Control)TxtLatNS).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLatNS).ForeColor = Color.Red;
+		TextBox txtLatNS = TxtLatNS;
+		location = new Point(212, 36);
+		((Control)txtLatNS).Location = location;
+		((Control)TxtLatNS).Name = "TxtLatNS";
+		TextBox txtLatNS2 = TxtLatNS;
+		size = new Size(25, 22);
+		((Control)txtLatNS2).Size = size;
+		((Control)TxtLatNS).TabIndex = 14;
+		TxtLatNS.Text = "N";
+		TxtLatNS.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLatSec).BorderStyle = (BorderStyle)1;
+		((Control)TxtLatSec).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLatSec).ForeColor = Color.Red;
+		TextBox txtLatSec = TxtLatSec;
+		location = new Point(188, 36);
+		((Control)txtLatSec).Location = location;
+		((Control)TxtLatSec).Name = "TxtLatSec";
+		TextBox txtLatSec2 = TxtLatSec;
+		size = new Size(24, 22);
+		((Control)txtLatSec2).Size = size;
+		((Control)TxtLatSec).TabIndex = 13;
+		TxtLatSec.Text = "00";
+		TxtLatSec.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLatMin).BorderStyle = (BorderStyle)1;
+		((Control)TxtLatMin).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLatMin).ForeColor = Color.Red;
+		TextBox txtLatMin = TxtLatMin;
+		location = new Point(163, 36);
+		((Control)txtLatMin).Location = location;
+		((Control)TxtLatMin).Name = "TxtLatMin";
+		TextBox txtLatMin2 = TxtLatMin;
+		size = new Size(25, 22);
+		((Control)txtLatMin2).Size = size;
+		((Control)TxtLatMin).TabIndex = 12;
+		TxtLatMin.Text = "01";
+		TxtLatMin.TextAlign = (HorizontalAlignment)2;
+		((TextBoxBase)TxtLatDeg).BorderStyle = (BorderStyle)1;
+		((Control)TxtLatDeg).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)TxtLatDeg).ForeColor = Color.Red;
+		TextBox txtLatDeg = TxtLatDeg;
+		location = new Point(139, 36);
+		((Control)txtLatDeg).Location = location;
+		((Control)TxtLatDeg).Name = "TxtLatDeg";
+		TextBox txtLatDeg2 = TxtLatDeg;
+		size = new Size(25, 22);
+		((Control)txtLatDeg2).Size = size;
+		((Control)TxtLatDeg).TabIndex = 11;
+		TxtLatDeg.Text = "10";
+		TxtLatDeg.TextAlign = (HorizontalAlignment)2;
+		CmbRot.BackColor = Color.Red;
+		((Control)CmbRot).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		CmbRot.ForeColor = SystemColors.ButtonHighlight;
+		((ListControl)CmbRot).FormattingEnabled = true;
+		CmbRot.Items.AddRange(new object[12]
+		{
+			"1", "2", "3", "4", "5", "6", "7", "8", "9", "10",
+			"11", "12"
+		});
+		ComboBox cmbRot = CmbRot;
+		location = new Point(466, 11);
+		((Control)cmbRot).Location = location;
+		((Control)CmbRot).Name = "CmbRot";
+		ComboBox cmbRot2 = CmbRot;
+		size = new Size(40, 22);
+		((Control)cmbRot2).Size = size;
+		((Control)CmbRot).TabIndex = 9;
+		CmbRot.Text = "1";
+		cmbMF.BackColor = Color.White;
+		cmbMF.FlatStyle = (FlatStyle)3;
+		((Control)cmbMF).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		cmbMF.ForeColor = Color.Red;
+		((ListControl)cmbMF).FormattingEnabled = true;
+		cmbMF.Items.AddRange(new object[3] { "M", "F", "T" });
+		ComboBox obj = cmbMF;
+		location = new Point(177, 11);
+		((Control)obj).Location = location;
+		((Control)cmbMF).Name = "cmbMF";
+		ComboBox obj2 = cmbMF;
+		size = new Size(37, 22);
+		((Control)obj2).Size = size;
+		((Control)cmbMF).TabIndex = 1;
+		cmbMF.Text = "M";
+		((TextBoxBase)txtName).BackColor = Color.White;
+		((TextBoxBase)txtName).BorderStyle = (BorderStyle)1;
+		((Control)txtName).Font = new Font("Bookman Old Style", 9f, (FontStyle)1);
+		((TextBoxBase)txtName).ForeColor = Color.Red;
+		TextBox obj3 = txtName;
+		location = new Point(5, 11);
+		((Control)obj3).Location = location;
+		((Control)txtName).Name = "txtName";
+		TextBox obj4 = txtName;
+		size = new Size(168, 22);
+		((Control)obj4).Size = size;
+		((Control)txtName).TabIndex = 0;
+		txtName.Text = "Baskaran S/o S.Krishnan";
+		Button btnRun = BtnRun;
+		location = new Point(531, 23);
+		((Control)btnRun).Location = location;
+		((Control)BtnRun).Name = "BtnRun";
+		Button btnRun2 = BtnRun;
+		size = new Size(62, 47);
+		((Control)btnRun2).Size = size;
+		((Control)BtnRun).TabIndex = 154;
+		((ButtonBase)BtnRun).Text = "Run >>";
+		((ButtonBase)BtnRun).UseVisualStyleBackColor = true;
+		Button btnPrint = BtnPrint;
+		location = new Point(610, 23);
+		((Control)btnPrint).Location = location;
+		((Control)BtnPrint).Name = "BtnPrint";
+		Button btnPrint2 = BtnPrint;
+		size = new Size(64, 47);
+		((Control)btnPrint2).Size = size;
+		((Control)BtnPrint).TabIndex = 155;
+		((ButtonBase)BtnPrint).Text = "Print";
+		((ButtonBase)BtnPrint).UseVisualStyleBackColor = true;
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).AutoSizeMode = (DataGridViewAutoSizeColumnMode)1;
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).FillWeight = 167.6829f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).HeaderText = "CS";
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).MinimumWidth = 3;
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).Name = "DataGridViewTextBoxColumn32";
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).ReadOnly = true;
+		DataGridViewTextBoxColumn32.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn32).Width = 27;
+		((DataGridViewColumn)DataGridViewTextBoxColumn33).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn33).HeaderText = "SGL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn33).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn33).Name = "DataGridViewTextBoxColumn33";
+		((DataGridViewColumn)DataGridViewTextBoxColumn33).ReadOnly = true;
+		DataGridViewTextBoxColumn33.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn34).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn34).HeaderText = "DSL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn34).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn34).Name = "DataGridViewTextBoxColumn34";
+		((DataGridViewColumn)DataGridViewTextBoxColumn34).ReadOnly = true;
+		DataGridViewTextBoxColumn34.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn35).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn35).HeaderText = "BTL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn35).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn35).Name = "DataGridViewTextBoxColumn35";
+		((DataGridViewColumn)DataGridViewTextBoxColumn35).ReadOnly = true;
+		DataGridViewTextBoxColumn35.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn36).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn36).HeaderText = "ANL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn36).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn36).Name = "DataGridViewTextBoxColumn36";
+		((DataGridViewColumn)DataGridViewTextBoxColumn36).ReadOnly = true;
+		DataGridViewTextBoxColumn36.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).AutoSizeMode = (DataGridViewAutoSizeColumnMode)1;
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).HeaderText = "Deg";
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).MinimumWidth = 10;
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).Name = "DataGridViewTextBoxColumn38";
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).ReadOnly = true;
+		DataGridViewTextBoxColumn38.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn38).Width = 80;
+		((DataGridViewColumn)DataGridViewTextBoxColumn40).FillWeight = 75.20042f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn40).HeaderText = "Plan";
+		((DataGridViewColumn)DataGridViewTextBoxColumn40).MinimumWidth = 6;
+		((DataGridViewColumn)DataGridViewTextBoxColumn40).Name = "DataGridViewTextBoxColumn40";
+		((DataGridViewColumn)DataGridViewTextBoxColumn40).ReadOnly = true;
+		DataGridViewTextBoxColumn40.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn42).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn42).HeaderText = "SGL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn42).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn42).Name = "DataGridViewTextBoxColumn42";
+		((DataGridViewColumn)DataGridViewTextBoxColumn42).ReadOnly = true;
+		DataGridViewTextBoxColumn42.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn43).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn43).HeaderText = "STL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn43).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn43).Name = "DataGridViewTextBoxColumn43";
+		((DataGridViewColumn)DataGridViewTextBoxColumn43).ReadOnly = true;
+		DataGridViewTextBoxColumn43.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn44).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn44).HeaderText = "SBL";
+		((DataGridViewColumn)DataGridViewTextBoxColumn44).MinimumWidth = 4;
+		((DataGridViewColumn)DataGridViewTextBoxColumn44).Name = "DataGridViewTextBoxColumn44";
+		((DataGridViewColumn)DataGridViewTextBoxColumn44).ReadOnly = true;
+		DataGridViewTextBoxColumn44.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)DataGridViewTextBoxColumn45).FillWeight = 56.11189f;
+		((DataGridViewColumn)DataGridViewTextBoxColumn45).HeaderText = "SSB";
+		((DataGridViewColumn)DataGridViewTextBoxColumn45).Name = "DataGridViewTextBoxColumn45";
+		((DataGridViewColumn)DataGridViewTextBoxColumn45).ReadOnly = true;
+		DataGridViewTextBoxColumn45.SortMode = (DataGridViewColumnSortMode)0;
+		((DataGridViewColumn)Column4).AutoSizeMode = (DataGridViewAutoSizeColumnMode)1;
+		((DataGridViewColumn)Column4).FillWeight = 452.1096f;
+		((DataGridViewColumn)Column4).HeaderText = "Asp";
+		((DataGridViewColumn)Column4).Name = "Column4";
+		((DataGridViewColumn)Column4).ReadOnly = true;
+		((DataGridViewColumn)Column4).Width = 90;
+		((DataGridViewColumn)Column1).HeaderText = "String";
+		((DataGridViewColumn)Column1).Name = "Column1";
+		((DataGridViewColumn)Column1).ReadOnly = true;
+		SizeF autoScaleDimensions = new SizeF(6f, 13f);
+		((ContainerControl)this).AutoScaleDimensions = autoScaleDimensions;
+		((ContainerControl)this).AutoScaleMode = (AutoScaleMode)1;
+		size = new Size(686, 597);
+		((Form)this).ClientSize = size;
+		((Control)this).Controls.Add((Control)(object)BtnPrint);
+		((Control)this).Controls.Add((Control)(object)BtnRun);
+		((Control)this).Controls.Add((Control)(object)GroupBox2);
+		((Control)this).Controls.Add((Control)(object)DgvPrograssionTableFull);
+		((Control)this).Name = "FrmNewCuspChart";
+		((Form)this).Text = "Baskara Cuspal Chart Full Events";
+		((ISupportInitialize)DgvPrograssionTableFull).EndInit();
+		((Control)GroupBox2).ResumeLayout(false);
+		((Control)GroupBox2).PerformLayout();
+		((Control)this).ResumeLayout(false);
+	}
+
+	private void Button1_Click(object sender, EventArgs e)
+	{
+		//IL_01b7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01c1: Expected O, but got Unknown
+		((Control)this).Cursor = Cursors.WaitCursor;
+		modGlobal.assignGlobal_SMtamil();
+		dasadata dasadata = new dasadata();
+		ChartCalculator chartCalculator = new ChartCalculator();
+		chartCalculator.SetLon(Conversions.ToInteger(TxtLonDeg.Text), Conversions.ToInteger(TxtLonMin.Text), Conversions.ToInteger(TxtLonSec.Text), TxtLonEW.Text);
+		chartCalculator.SetLat(Conversions.ToInteger(TxtLatDeg.Text), Conversions.ToInteger(TxtLatMin.Text), Conversions.ToInteger(TxtLatSec.Text), TxtLatNS.Text);
+		chartCalculator.SetGMT(Conversions.ToInteger(TxtTzHH.Text), Conversions.ToInteger(TxtTzMM.Text), TxtTzPM.Text);
+		chartCalculator.SetTC(Conversions.ToInteger(TxtTcHH.Text), Conversions.ToInteger(TxtTcMM.Text), TxtTcPM.Text);
+		chartCalculator.SetDate(Conversions.ToInteger(TxtBirthDay.Text), Conversions.ToInteger(TxtBirthMonth.Text), Conversions.ToInteger(TxtBirthYear.Text));
+		chartCalculator.SetTime(Conversions.ToInteger(TxtBirthHour.Text), Conversions.ToInteger(TxtBirthMinute.Text), Conversions.ToInteger(TxtBirthSecond.Text));
+		chartCalculator.isTru = true;
+		chartCalculator.A01_calcKPNatal();
+		chartCalculator.A05_calcDasa();
+		PlanetCheckChange();
+		DgvPrograssionTableFull.RowTemplate.DefaultCellStyle.Font = new Font("SM-TAMIL-17", 9f, (FontStyle)0);
+		int num = 0;
+		checked
+		{
+			int num2;
+			int num3;
+			do
+			{
+				dt.Rows.Add(num + 1, Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_RashiLordInt(chartCalculator.hcus[num], isDasa: false), ModFunc.kp_RashiLordInt(chartCalculator.hcus[num], isDasa: false))), Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_StarLordInt(chartCalculator.hcus[num], isDasa: false), ModFunc.kp_StarLordInt(chartCalculator.hcus[num], isDasa: false))), Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.hcus[num], isSubSub: false)), ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.hcus[num], isSubSub: false)))), Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.hcus[num], isSubSub: true)), ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.hcus[num], isSubSub: true)))), Strings.Trim(ModHpFunc.hp_FormalDegSh(chartCalculator.hcus[num])), "", "", "", "", "", "");
+				num++;
+				num2 = num;
+				num3 = 11;
+			}
+			while (num2 <= num3);
+			int num4 = 0;
+			int num5;
+			do
+			{
+				dt.Rows.Add("", "", "", "", "", ModHpFunc.hp_FormalDegSh(chartCalculator.pPos[num4]), ModFunc.kp_PlanetName(num4, chartCalculator.isRe[num4]), ModFunc.kp_PlanetName(ModFunc.kp_RashiLordInt(chartCalculator.pPos[num4], isDasa: false), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_StarLordInt(chartCalculator.pPos[num4], isDasa: false), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.pPos[num4], isSubSub: false)), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(chartCalculator.pPos[num4], isSubSub: true)), 0.0), "");
+				num4++;
+				num5 = num4;
+				num3 = 11;
+			}
+			while (num5 <= num3);
+			dt.DefaultView.Sort = "DMS";
+			dt = dt.DefaultView.ToTable();
+			int num6 = dt.Rows.Count - 1;
+			int num7 = num6;
+			int num8 = 0;
+			while (true)
+			{
+				int num9 = num8;
+				num3 = num7;
+				if (num9 > num3)
+				{
+					break;
+				}
+				string text = Conversions.ToString(dt.Rows[num8][8]);
+				string text2 = Conversions.ToString(dt.Rows[num8][9]);
+				string text3 = Conversions.ToString(dt.Rows[num8][10]);
+				int num10 = 0;
+				int num15;
+				do
+				{
+					string text4 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.mDasL[num10]];
+					int num11 = 0;
+					int num14;
+					do
+					{
+						string text5 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.bDasL[num10, num11]];
+						int num12 = 0;
+						int num13;
+						do
+						{
+							string text6 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.aDasL[num10, num11, num12]];
+							if ((Operators.CompareString(text, text4, false) == 0) & (Operators.CompareString(text2, text5, false) == 0) & (Operators.CompareString(text3, text6, false) == 0))
+							{
+								dt.Rows[num8][11] = ModFunc.kp_RevJday_reverse(MyProject.Forms.FrmMain.aDas[num10, num11, num12]);
+							}
+							num12++;
+							num13 = num12;
+							num3 = 8;
+						}
+						while (num13 <= num3);
+						num11++;
+						num14 = num11;
+						num3 = 8;
+					}
+					while (num14 <= num3);
+					num10++;
+					num15 = num10;
+					num3 = 8;
+				}
+				while (num15 <= num3);
+				num8++;
+			}
+			int num16 = num6;
+			int num17 = 0;
+			while (true)
+			{
+				int num18 = num17;
+				num3 = num16;
+				if (num18 > num3)
+				{
+					break;
+				}
+				string text = Conversions.ToString(dt.Rows[num17][2]);
+				string text2 = Conversions.ToString(dt.Rows[num17][3]);
+				string text3 = Conversions.ToString(dt.Rows[num17][4]);
+				int num10 = 0;
+				int num23;
+				do
+				{
+					string text4 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.mDasL[num10]];
+					int num19 = 0;
+					int num22;
+					do
+					{
+						string text5 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.bDasL[num10, num19]];
+						int num20 = 0;
+						int num21;
+						do
+						{
+							string text6 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.aDasL[num10, num19, num20]];
+							if ((Operators.CompareString(text, text4, false) == 0) & (Operators.CompareString(text2, text5, false) == 0) & (Operators.CompareString(text3, text6, false) == 0))
+							{
+								dt.Rows[num17][11] = ModFunc.kp_RevJday_reverse(MyProject.Forms.FrmMain.aDas[num10, num19, num20]);
+							}
+							num20++;
+							num21 = num20;
+							num3 = 8;
+						}
+						while (num21 <= num3);
+						num19++;
+						num22 = num19;
+						num3 = 8;
+					}
+					while (num22 <= num3);
+					num10++;
+					num23 = num10;
+					num3 = 8;
+				}
+				while (num23 <= num3);
+				num17++;
+			}
+			int num24 = num6 - 1;
+			int num25 = 0;
+			while (true)
+			{
+				int num26 = num25;
+				num3 = num24;
+				if (num26 > num3)
+				{
+					break;
+				}
+				string text7 = Conversions.ToString(dt.Rows[num25][0]);
+				if (Operators.CompareString(text7, "1", false) == 0)
+				{
+					int num27 = num6;
+					int num10 = 0;
+					while (true)
+					{
+						int num28 = num10;
+						num3 = num27;
+						if (num28 <= num3)
+						{
+							unchecked
+							{
+								int index = checked(num25 + num10) % checked(num6 + 1);
+								DgvPrograssionTableFull.Rows.Add(new object[12]
+								{
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][0]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][1]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][2]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][3]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][4]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][5]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][6]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][7]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][8]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][9]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][10]),
+									RuntimeHelpers.GetObjectValue(dt.Rows[index][11])
+								});
+							}
+							num10++;
+							continue;
+						}
+						break;
+					}
+					break;
+				}
+				num25++;
+			}
+			aspect_conj_String_cusp();
+			aspect_conj_String_plant();
+			((Control)this).Cursor = Cursors.Default;
+		}
+	}
+
+	private void aspect_conj_String_cusp()
+	{
+		double lBor = MyProject.Forms.FrmMain.lBor;
+		checked
+		{
+			int num = Baskaracalc.arrayFind(_2193kp, lBor) - 1;
+			lBor = MyProject.Forms.FrmMain.lBor;
+			num = Baskaracalc.arrayFind(_2193kp, lBor) - 1;
+			int num2 = DgvPrograssionTableFull.Rows.Count - 1;
+			int num3 = 0;
+			while (true)
+			{
+				int num4 = num3;
+				int num5 = num2;
+				if (num4 > num5)
+				{
+					break;
+				}
+				int num6 = 0;
+				int num13;
+				do
+				{
+					string text = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.mDasL[num6]];
+					string text2 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[2].Value);
+					if (Operators.CompareString(text2, text, false) == 0)
+					{
+						int num7 = 0;
+						int num12;
+						do
+						{
+							string text3 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.bDasL[num6, num7]];
+							string text4 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[3].Value);
+							if (Operators.CompareString(text3, text4, false) == 0)
+							{
+								int num8 = 0;
+								int num11;
+								do
+								{
+									string text5 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.aDasL[num6, num7, num8]];
+									string text6 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[4].Value);
+									if (Operators.CompareString(text5, text6, false) == 0)
+									{
+										string toConvert = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[5].Value);
+										double num9 = Baskaracalc.DMStoDD(toConvert);
+										double hcusp = num9;
+										object objectValue = RuntimeHelpers.GetObjectValue(Interaction.IIf(Operators.CompareString(DgvPrograssionTableFull.Rows[num3].Cells[0].ToString(), "", false) != 0, (object)true, (object)false));
+										double num10 = num + num6 * 9 * 9 + num7 * 9 + num8;
+										double mpos = _2193kp[Conversions.ToInteger(Interaction.IIf(num10 > 2193.0, (object)(num10 - 2193.0), (object)num10))];
+										string value = Baskaracalc.conj_new(hcusp, mpos, Conversions.ToBoolean(objectValue));
+										DgvPrograssionTableFull.Rows[num3].Cells[12].Value = value;
+									}
+									num8++;
+									num11 = num8;
+									num5 = 8;
+								}
+								while (num11 <= num5);
+							}
+							num7++;
+							num12 = num7;
+							num5 = 8;
+						}
+						while (num12 <= num5);
+					}
+					num6++;
+					num13 = num6;
+					num5 = 8;
+				}
+				while (num13 <= num5);
+				num3++;
+			}
+		}
+	}
+
+	private void aspect_conj_String_plant()
+	{
+		double lBor = MyProject.Forms.FrmMain.lBor;
+		checked
+		{
+			int num = Baskaracalc.arrayFind(_2193kp, lBor) - 1;
+			lBor = MyProject.Forms.FrmMain.lBor;
+			num = Baskaracalc.arrayFind(_2193kp, lBor) - 1;
+			int num2 = DgvPrograssionTableFull.Rows.Count - 1;
+			int num3 = 0;
+			while (true)
+			{
+				int num4 = num3;
+				int num5 = num2;
+				if (num4 > num5)
+				{
+					break;
+				}
+				int num6 = 0;
+				int num13;
+				do
+				{
+					string text = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.mDasL[num6]];
+					string text2 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[8].Value);
+					if (Operators.CompareString(text2, text, false) == 0)
+					{
+						int num7 = 0;
+						int num12;
+						do
+						{
+							string text3 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.bDasL[num6, num7]];
+							string text4 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[9].Value);
+							if (Operators.CompareString(text3, text4, false) == 0)
+							{
+								int num8 = 0;
+								int num11;
+								do
+								{
+									string text5 = modGlobal.planetName2Tr[MyProject.Forms.FrmMain.aDasL[num6, num7, num8]];
+									string text6 = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[10].Value);
+									if (Operators.CompareString(text5, text6, false) == 0)
+									{
+										string toConvert = Conversions.ToString(DgvPrograssionTableFull.Rows[num3].Cells[5].Value);
+										double num9 = Baskaracalc.DMStoDD(toConvert);
+										double hcusp = num9;
+										object objectValue = RuntimeHelpers.GetObjectValue(Interaction.IIf(Operators.CompareString(DgvPrograssionTableFull.Rows[num3].Cells[0].ToString(), "", false) != 0, (object)false, (object)true));
+										double num10 = num + num6 * 9 * 9 + num7 * 9 + num8;
+										double mpos = _2193kp[Conversions.ToInteger(Interaction.IIf(num10 > 2193.0, (object)(num10 - 2193.0), (object)num10))];
+										string value = Baskaracalc.conj_new(hcusp, mpos, Conversions.ToBoolean(objectValue));
+										DgvPrograssionTableFull.Rows[num3].Cells[12].Value = value;
+									}
+									num8++;
+									num11 = num8;
+									num5 = 8;
+								}
+								while (num11 <= num5);
+							}
+							num7++;
+							num12 = num7;
+							num5 = 8;
+						}
+						while (num12 <= num5);
+					}
+					num6++;
+					num13 = num6;
+					num5 = 8;
+				}
+				while (num13 <= num5);
+				num3++;
+			}
+		}
+	}
+
+	private void KB_chartPrint(double data, int idInt, DataGridView DT)
+	{
+		if (idInt < 12)
+		{
+			DgvPrograssionTableFull.Rows.Add(new object[6]
+			{
+				checked(idInt + 1),
+				Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_RashiLordInt(data, isDasa: false), ModFunc.kp_RashiLordInt(data, isDasa: false))),
+				Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_StarLordInt(data, isDasa: false), ModFunc.kp_StarLordInt(data, isDasa: false))),
+				Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: false)), ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: false)))),
+				Strings.Trim(ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: true)), ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: true)))),
+				Strings.Trim(ModHpFunc.hp_FormalDegSh(data))
+			});
+		}
+		else if (idInt > 12 && idInt < 24)
+		{
+			idInt = checked(idInt - 12);
+			DgvPrograssionTableFull.Rows.Add(new object[12]
+			{
+				"",
+				"",
+				"",
+				"",
+				"",
+				ModHpFunc.hp_FormalDegSh(data),
+				ModFunc.kp_PlanetName(idInt, 0.0),
+				"",
+				ModFunc.kp_PlanetName(ModFunc.kp_RashiLordInt(data, isDasa: false), 0.0),
+				ModFunc.kp_PlanetName(ModFunc.kp_StarLordInt(data, isDasa: false), 0.0),
+				ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: false)), 0.0),
+				ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(data, isSubSub: true)), 0.0)
+			});
+		}
+	}
+
+	private void PlanetCheckChange()
+	{
+		double[] array = new double[12];
+		int[] array2 = new int[9] { 0, 1, 4, 2, 5, 3, 6, 11, 11 };
+		int[] array3 = new int[8] { 0, 2, 3, 4, 5, 6, 7, 8 };
+		int num = 0;
+		int num2 = 0;
+		int num3 = 0;
+		num = Conversions.ToInteger(TxtBirthHour.Text);
+		checked
+		{
+			num2 = Conversions.ToInteger(TxtBirthMinute.Text) - 1;
+			num3 = Conversions.ToInteger(TxtBirthSecond.Text);
+			double ihour = (double)num + (double)num2 / 60.0 + (double)num3 / 3600.0;
+			double num4 = Conversions.ToDouble(TxtTcHH.Text) + Conversions.ToDouble(TxtTcMM.Text) / 60.0;
+			if (Operators.CompareString(TxtTcPM.Text, "-", false) == 0)
+			{
+				num4 *= -1.0;
+			}
+			double num5 = Conversions.ToDouble(TxtTzHH.Text) + Conversions.ToDouble(TxtTzMM.Text) / 60.0;
+			if (Operators.CompareString(TxtTzPM.Text, "-", false) == 0)
+			{
+				num5 *= -1.0;
+			}
+			double[] array4 = new double[6];
+			string serr = "";
+			int iYear = Conversions.ToInteger(TxtBirthYear.Text);
+			int iMonth = Conversions.ToInteger(TxtBirthMonth.Text);
+			int num6 = Conversions.ToInteger(TxtBirthDay.Text);
+			string text = "";
+			double num7 = 0.0006944444444444444;
+			int transitTotal = 0;
+			int num8 = 0;
+			int num20;
+			int num17;
+			do
+			{
+				if (num8 != 1)
+				{
+					int num9 = 0;
+					int num19;
+					do
+					{
+						double num10 = Module1.swe_julday(iYear, iMonth, num6 + num9, ihour, 1);
+						num10 = num10 - num5 / 24.0 + num4 / 24.0;
+						int num11 = 0;
+						int num18;
+						do
+						{
+							int num12 = 0;
+							int num16;
+							do
+							{
+								long num13 = Module1.swe_calc_ut(num10, array2[num8], 256, ref array4[0], ref serr);
+								double num14 = array4[0];
+								array[0] = array4[3];
+								if (num8 == 8)
+								{
+									num14 += 180.0;
+								}
+								double num15 = ModFunc.KB_Ayanamsa(num10);
+								num14 = ModHpFunc.hp_Rnd0To360v(ModHpFunc.hp_Rnd0To360v(num14 - num15));
+								if (Operators.CompareString(text, ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(num14, isSubSub: true)), 0.0), false) != 0)
+								{
+									dt.Rows.Add("", "", "", "", "", ModHpFunc.hp_FormalDegSh_SM(num14), ModFunc.kp_PlanetName(num8, array[0]), ModFunc.kp_PlanetName(ModFunc.kp_RashiLordInt(num14, isDasa: false), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_StarLordInt(num14, isDasa: false), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(num14, isSubSub: false)), 0.0), ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(num14, isSubSub: true)), 0.0), "");
+								}
+								text = ModFunc.kp_PlanetName(ModFunc.kp_PID2N(ModFunc.kp_SubLord(num14, isSubSub: true)), 0.0);
+								num10 += num7;
+								num12++;
+								num16 = num12;
+								num17 = 60;
+							}
+							while (num16 <= num17);
+							num11++;
+							num18 = num11;
+							num17 = 23;
+						}
+						while (num18 <= num17);
+						if (num10 > num10 + 9.0 + 0.001)
+						{
+							break;
+						}
+						num9++;
+						num19 = num9;
+						num17 = 9;
+					}
+					while (num19 <= num17);
+				}
+				num8++;
+				num20 = num8;
+				num17 = 8;
+			}
+			while (num20 <= num17);
+			TransitTotal = transitTotal;
+		}
+	}
+
+	private void FrmNewCuspChart_Load(object sender, EventArgs e)
+	{
+		//IL_019e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01a8: Expected O, but got Unknown
+		//IL_0044: Unknown result type (might be due to invalid IL or missing references)
+		//IL_004e: Expected O, but got Unknown
+		if (Operators.CompareString(MyProject.Forms.frmClientInput.CmbLang.Text, "Tamil", false) == 0)
+		{
+			DataGridView dgvPrograssionTableFull = DgvPrograssionTableFull;
+			dgvPrograssionTableFull.ColumnHeadersDefaultCellStyle.Font = new Font("SM-TAMIL-17", 9.5f, (FontStyle)0);
+			dgvPrograssionTableFull.Columns[0].HeaderText = "gh";
+			dgvPrograssionTableFull.Columns[1].HeaderText = "tPL";
+			dgvPrograssionTableFull.Columns[2].HeaderText = "jrh";
+			dgvPrograssionTableFull.Columns[3].HeaderText = "Gj;";
+			dgvPrograssionTableFull.Columns[4].HeaderText = "me;";
+			dgvPrograssionTableFull.Columns[5].HeaderText = "gh.f.tp";
+			dgvPrograssionTableFull.Columns[6].HeaderText = "fpuf";
+			dgvPrograssionTableFull.Columns[7].HeaderText = "tPL";
+			dgvPrograssionTableFull.Columns[8].HeaderText = "el;";
+			dgvPrograssionTableFull.Columns[9].HeaderText = "cg";
+			dgvPrograssionTableFull.Columns[10].HeaderText = "ASP";
+			dgvPrograssionTableFull.Columns[11].HeaderText = "Status";
+			dgvPrograssionTableFull.Columns[12].HeaderText = "Status";
+			dgvPrograssionTableFull = null;
+		}
+		else
+		{
+			DataGridView dgvPrograssionTableFull2 = DgvPrograssionTableFull;
+			dgvPrograssionTableFull2.ColumnHeadersDefaultCellStyle.Font = new Font("Franklin Gothic Book", 8f, (FontStyle)0);
+			dgvPrograssionTableFull2.Columns[0].HeaderText = "CS";
+			dgvPrograssionTableFull2.Columns[1].HeaderText = "Sgl";
+			dgvPrograssionTableFull2.Columns[2].HeaderText = "Das";
+			dgvPrograssionTableFull2.Columns[3].HeaderText = "Bhu";
+			dgvPrograssionTableFull2.Columns[4].HeaderText = "Ant";
+			dgvPrograssionTableFull2.Columns[5].HeaderText = "D.M.S";
+			dgvPrograssionTableFull2.Columns[6].HeaderText = "Plan";
+			dgvPrograssionTableFull2.Columns[7].HeaderText = "Sgl";
+			dgvPrograssionTableFull2.Columns[8].HeaderText = "Stl";
+			dgvPrograssionTableFull2.Columns[9].HeaderText = "Sbl";
+			dgvPrograssionTableFull2.Columns[10].HeaderText = "Ssl";
+			dgvPrograssionTableFull2.Columns[11].HeaderText = "Asp";
+			dgvPrograssionTableFull2.Columns[12].HeaderText = "Status";
+			dgvPrograssionTableFull2 = null;
+		}
+		DataTable datatableSort = DatatableSort;
+		datatableSort.Columns.Add("Cusp", Type.GetType("System.String"));
+		datatableSort.Columns.Add("SGL", Type.GetType("System.String"));
+		datatableSort.Columns.Add("DSL", Type.GetType("System.String"));
+		datatableSort.Columns.Add("BTL", Type.GetType("System.String"));
+		datatableSort.Columns.Add("ANL", Type.GetType("System.String"));
+		datatableSort.Columns.Add("Deg", Type.GetType("System.String"));
+		datatableSort.Columns.Add("Pln", Type.GetType("System.String"));
+		datatableSort.Columns.Add("H", Type.GetType("System.String"));
+		datatableSort.Columns.Add("SGN", Type.GetType("System.String"));
+		datatableSort.Columns.Add("DAS", Type.GetType("System.String"));
+		datatableSort.Columns.Add("BHU", Type.GetType("System.String"));
+		datatableSort.Columns.Add("ANT", Type.GetType("System.String"));
+		datatableSort.Columns.Add("SOO", Type.GetType("System.String"));
+		datatableSort = null;
+		DataTable dataTable = dt;
+		dataTable.Columns.Add("CS", Type.GetType("System.String"));
+		dataTable.Columns.Add("SGL", Type.GetType("System.String"));
+		dataTable.Columns.Add("DSL", Type.GetType("System.String"));
+		dataTable.Columns.Add("BTL", Type.GetType("System.String"));
+		dataTable.Columns.Add("ANL", Type.GetType("System.String"));
+		dataTable.Columns.Add("DMS", Type.GetType("System.String"));
+		dataTable.Columns.Add("PLN", Type.GetType("System.String"));
+		dataTable.Columns.Add("SGN", Type.GetType("System.String"));
+		dataTable.Columns.Add("STL", Type.GetType("System.String"));
+		dataTable.Columns.Add("SBL", Type.GetType("System.String"));
+		dataTable.Columns.Add("SSL", Type.GetType("System.String"));
+		dataTable.Columns.Add("ASP", Type.GetType("System.String"));
+		dataTable = null;
+		txtName.Text = MyProject.Forms.frmClientInput.txtName.Text;
+		TxtBirthPlace.Text = MyProject.Forms.frmClientInput.TxtBirthPlace.Text;
+		TxtBirthDay.Text = MyProject.Forms.frmClientInput.TxtBirthDay.Text;
+		TxtBirthMonth.Text = MyProject.Forms.frmClientInput.TxtBirthMonth.Text;
+		TxtBirthYear.Text = MyProject.Forms.frmClientInput.TxtBirthYear.Text;
+		TxtBirthHour.Text = MyProject.Forms.frmClientInput.TxtBirthHour.Text;
+		TxtBirthMinute.Text = MyProject.Forms.frmClientInput.TxtBirthMinute.Text;
+		TxtBirthSecond.Text = MyProject.Forms.frmClientInput.TxtBirthSecond.Text;
+		TxtLatDeg.Text = MyProject.Forms.frmClientInput.TxtLatDeg.Text;
+		TxtLatMin.Text = MyProject.Forms.frmClientInput.TxtLatMin.Text;
+		TxtLatSec.Text = MyProject.Forms.frmClientInput.TxtLatSec.Text;
+		TxtLatNS.Text = MyProject.Forms.frmClientInput.TxtLatNS.Text;
+		TxtLonDeg.Text = MyProject.Forms.frmClientInput.TxtLonDeg.Text;
+		TxtLonMin.Text = MyProject.Forms.frmClientInput.TxtLonMin.Text;
+		TxtLonSec.Text = MyProject.Forms.frmClientInput.TxtLonSec.Text;
+		TxtLonEW.Text = MyProject.Forms.frmClientInput.TxtLonEW.Text;
+		TxtTzHH.Text = MyProject.Forms.frmClientInput.TxtTzHH.Text;
+		TxtTzMM.Text = MyProject.Forms.frmClientInput.TxtTzMM.Text;
+		TxtTzPM.Text = MyProject.Forms.frmClientInput.TxtTzPM.Text;
+		TxtTcHH.Text = MyProject.Forms.frmClientInput.TxtTcHH.Text;
+		TxtTcMM.Text = MyProject.Forms.frmClientInput.TxtTcMM.Text;
+		TxtTcPM.Text = MyProject.Forms.frmClientInput.TxtTcPM.Text;
+	}
+
+	private void B01_posSort(double[] posList, int min, int max)
+	{
+		checked
+		{
+			int num = max - 1;
+			int num2 = min;
+			while (true)
+			{
+				int num3 = num2;
+				int num4 = num;
+				if (num3 > num4)
+				{
+					break;
+				}
+				double num5 = posList[num2];
+				int num6 = num2;
+				int num7 = num2 + 1;
+				while (true)
+				{
+					int num8 = num7;
+					num4 = max;
+					if (num8 > num4)
+					{
+						break;
+					}
+					if (posList[num7] < num5)
+					{
+						num5 = posList[num7];
+						num6 = num7;
+					}
+					num7++;
+				}
+				posList[num6] = posList[num2];
+				posList[num2] = num5;
+				num2++;
+			}
+		}
+	}
+
+	private void PrnDocA4_PrintPage(object sender, PrintPageEventArgs e)
+	{
+		//IL_0023: Unknown result type (might be due to invalid IL or missing references)
+		//IL_002a: Expected O, but got Unknown
+		//IL_002f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0036: Expected O, but got Unknown
+		//IL_0066: Unknown result type (might be due to invalid IL or missing references)
+		//IL_006d: Expected O, but got Unknown
+		//IL_0072: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0079: Expected O, but got Unknown
+		//IL_00d3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00da: Expected O, but got Unknown
+		//IL_00be: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00c5: Expected O, but got Unknown
+		//IL_00e5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00eb: Expected O, but got Unknown
+		//IL_0104: Unknown result type (might be due to invalid IL or missing references)
+		//IL_010a: Expected O, but got Unknown
+		//IL_045a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0460: Expected O, but got Unknown
+		//IL_0465: Unknown result type (might be due to invalid IL or missing references)
+		//IL_046c: Expected O, but got Unknown
+		//IL_046c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0473: Expected O, but got Unknown
+		//IL_0159: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0160: Expected O, but got Unknown
+		//IL_02d4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02db: Expected O, but got Unknown
+		//IL_0343: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0348: Unknown result type (might be due to invalid IL or missing references)
+		//IL_034b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0352: Invalid comparison between Unknown and I4
+		//IL_0354: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0358: Invalid comparison between Unknown and I4
+		//IL_037a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0381: Invalid comparison between Unknown and I4
+		//IL_0383: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0387: Invalid comparison between Unknown and I4
+		int num = 100;
+		int num2 = 100;
+		int num3 = 100;
+		int num4 = 100;
+		string text = "Baskara Astrology Birth 9 Days Transit";
+		Font val = new Font("bookman old style", 14f, (FontStyle)1);
+		SolidBrush val2 = new SolidBrush(Color.Black);
+		e.Graphics.DrawString(text, val, (Brush)(object)val2, 100f, 50f);
+		SolidBrush val3 = new SolidBrush(Color.FromArgb(224, 224, 224));
+		StringFormat val4 = new StringFormat((StringFormatFlags)8192);
+		val4.LineAlignment = (StringAlignment)1;
+		val4.Trimming = (StringTrimming)3;
+		Font val5 = ((Operators.CompareString(MyProject.Forms.frmClientInput.CmbLang.Text, "Tamil", false) != 0) ? new Font("Bookmn Old Style", 8f, (FontStyle)0) : new Font("SM-TAMIL-17", 9f, (FontStyle)0));
+		int num5 = 0;
+		Color blue = Color.Blue;
+		Brush val6 = (Brush)new SolidBrush(blue);
+		Pen val7 = new Pen(Color.FromArgb(224, 224, 224), 1f);
+		Pen darkGray = Pens.DarkGray;
+		int num6 = 0;
+		bool flag = true;
+		int num7 = num2;
+		checked
+		{
+			Rectangle rectangle;
+			if (flag)
+			{
+				DataGridViewRow val8 = DgvPrograssionTableFull.Rows[num6];
+				int num8 = num;
+				foreach (DataGridViewCell item in (BaseCollection)val8.Cells)
+				{
+					DataGridViewCell val9 = item;
+					if (val9.Visible)
+					{
+						rectangle = new Rectangle(num8, num7, val9.Size.Width, val9.Size.Height);
+						e.Graphics.FillRectangle((Brush)(object)val3, rectangle);
+						e.Graphics.DrawRectangle(val7, rectangle);
+						rectangle.Offset(2, 0);
+						e.Graphics.DrawString(DgvPrograssionTableFull.Columns[val9.ColumnIndex].HeaderText, val5, Brushes.Black, (RectangleF)rectangle, val4);
+						num8 += rectangle.Width;
+						num5 = Math.Max(num5, rectangle.Height);
+					}
+				}
+				num7 += num5;
+			}
+			flag = false;
+			int num9 = DgvPrograssionTableFull.RowCount - 1;
+			int num10 = num6;
+			int num11 = num9;
+			int num12 = num10;
+			while (true)
+			{
+				int num13 = num12;
+				int num14 = num11;
+				if (num13 > num14 || DgvPrograssionTableFull.Rows[num12].IsNewRow)
+				{
+					break;
+				}
+				DataGridViewRow val8 = DgvPrograssionTableFull.Rows[num12];
+				int num8 = num;
+				num5 = 0;
+				num8 = num;
+				foreach (DataGridViewCell item2 in (BaseCollection)val8.Cells)
+				{
+					DataGridViewCell val10 = item2;
+					if (val10.Visible)
+					{
+						rectangle = new Rectangle(num8, num7, val10.Size.Width, val10.Size.Height);
+						e.Graphics.DrawRectangle(val7, rectangle);
+						DataGridViewContentAlignment alignment = DgvPrograssionTableFull.Columns[val10.ColumnIndex].DefaultCellStyle.Alignment;
+						unchecked
+						{
+							if ((int)alignment == 1024 || (int)alignment == 64)
+							{
+								val4.Alignment = (StringAlignment)2;
+								rectangle.Offset(-1, 0);
+							}
+							else if ((int)alignment == 512 || (int)alignment == 32)
+							{
+								val4.Alignment = (StringAlignment)1;
+							}
+							else
+							{
+								val4.Alignment = (StringAlignment)0;
+								rectangle.Offset(2, 0);
+							}
+							e.Graphics.DrawString(val10.FormattedValue.ToString(), val5, Brushes.Black, (RectangleF)rectangle, val4);
+						}
+						num8 += rectangle.Width;
+						num5 = Math.Max(num5, rectangle.Height);
+					}
+				}
+				num7 += num5;
+				num6 = num12 + 1;
+				num12++;
+			}
+			Font val11 = new Font("Bookmn Old Style", 8f, (FontStyle)1);
+			SolidBrush val12 = new SolidBrush(Color.Black);
+			StringFormat val13 = new StringFormat();
+			e.Graphics.DrawString("Software Developed by:Baskara Astrology research Institute chennai Ph.9443475219 / 9688915219", val11, (Brush)(object)val12, 150f, (float)e.MarginBounds.Bottom, val13);
+		}
+	}
+
+	private void BtnPrint_Click(object sender, EventArgs e)
+	{
+		PrnDocA4.DefaultPageSettings.Landscape = false;
+		PrnDocA4.Print();
+	}
+}

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="RefreshToolStripMenuItem.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAngEAAAKJUE5HDQoaCgAAAA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAACXBIWXMAAA7DAAAOwwHHb6hkAAABQElEQVQ4T5WSO0oEQRCGfxUFRRBEjUY8gRh4Ctl7iCcQQceeBzN6ECMDI1MxMNFAXIRVNBFkfeSLYNb+1V0tzYg7ux/8U11dj67pGQBmkg+x98DhG3A65f3taT5mKLFtlGtA9kVZ4GBdN5tMqG1iGTC7LH7kBHe0RzJVlkkzBM1JJvmvSXbrp3CTvHCDiTsrwGzSaCQ0m+RbPPGb6vtiw8RiQ4O/RI2EuInpMtwDqmWuOap5pr/vY+5C5ZL1omG1UdgXXOG8OkTWxwvqxIRTwxRjE14hliBfoZX49KCEGuUf+YNNkmRR1+NRVdUl1a/r+pP2oizLVQ0Nx1r/msaYV+okz/OOfI00TTsuYVRY3NUmD6olDQ0nTMBTn1h0XhTFJu07/Q+X0EbUoMfCa2qP6wF15RLaiBrcUO5vZJMzAPgBDuyLdeq8E4oAAAAASUVORK5CYIIL</value></data><data name="SaveToolStripMenuItem.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA8QIAAAKJUE5HDQoaCgAAAA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAAEZ0FNQQAAsY8L/GEFAAAACXBIWXMAAA7DAAAOwwHHb6hkAAACk0lEQVQ4T42T60tTYRzHB70K+hOCXnSxdJjE8jZteMGleBlBZJNcjrxtE5dsrVmYuCwikyiqN1K9yEqIfBGprFiSu9W2M89qsqlpTs1y6tSzadPw23NUmIWWP/jwPHB+fJ7v7znncNgyOJiMzo+zmS8NM4I2w+Q/YXvYXhafz7eT0+cLc3fsvz65J6ttzmqjYaW8sDg2x0r1w2Sx44DYhKgiO/byxCqOZzQcu2tfVUdUVotzZZnB/yocnELsmfc4es6BI2mlKo57gIlJqp1AarULy4sBhEIhMAyzKeyzhXk/EqtoiG4HESeQEsEIE5NSO4pkuQVLC4H1c7auhflJ8MpNyGsKRARJqgEky4wkwey2EvAqLMhpHEdc2rog4fznVcG2ExCBUDdEBOwdEEG8kiYC07YSLDJrCYQNXyIjxCt7wZebsRKeWT9n61oK/kB85V+ChJpPOKam0fzYgrutTtxpdRDI+oRag+zvPaXw4DmFpodWpKpdON6wYYQkVT/yrnnALTEhR9EFUbUe2Qo9hAoDhHIWPaJPvsbu3E5wJUbkNnqQ3TgWuUS+dhTZOi8kV95hwj8NxX0XBr+OA79C+BkKrM79qtsFQW0fDhXqkaNz//kaU7QjyL/5HZI6A3qoISRqveg0ujHxbQzDw8MYGuzHsw4bMuo9iCGC/Bs+FNyaiwj4RCBqnkZxvRlvzG4kXx5A+1sHvF4PaJoG3UvhUXsPMokgVmLCiWb/BgH5lA8rfMi8Oo3CSxaYqT4UN7nR1W2Di3bCbrfDYfuAlhdGCOqmcLDIiSydH+n1c4jmSzWrv3N6gexsnvhi2akSdZlKo5FrCDU1GnkVQalUyZVkLa1Uy3JPXygXkT6RWFvK7qVSadRv157qBUyuNp0AAAAASUVORK5CYIIL</value></data></root>
